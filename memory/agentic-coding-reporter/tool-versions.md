@@ -7,6 +7,9 @@ metadata:
 
 Snapshot as of 2026-09-28. Verify current state before quoting in future reports — names and versions have been shifting fast.
 
+## 2026-11-02 update
+- Claude Code v2.1.316 (Oct 31; primary code.claude.com/docs/en/changelog is fetchable). Codex CLI 0.166.0 (Oct 29). GPT-6.1 Terra (Oct 26). Copilot Fusion GA (Oct 28). Copilot SDK -> Microsoft Copilot SDK. MCP spec still 2026-07-28; Ruby SDK Tier 1 (Sept 29).
+
 ## 2026-10-26 update
 - **Codex CLI 0.164.0** (Oct 23, primary: learn.chatgpt.com/docs/changelog; old developers.openai.com/codex/changelog redirects there). Prior carry-forward rust-v0.162.1.
 - **Kimi K3.1 Pro** (Oct 23): $2/$10, API only, weights promised Nov 4. Artificial Analysis 55 vs Opus 5.5 at 58 (via Willison).

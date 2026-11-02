@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+2026-11-02 readings (newest): capex Q3 ~$227B (5 spenders), 2026 guide $803-828B; US GDP Q3 +3.4% (AI equip+software ~0.9-1.1pp, net exports -3.3pp); AWS +39%, Amazon TTM FCF -$42.4B; Fed 3.75-4.00%. Payrolls/Challenger/productivity/VC unchanged (Sept/Q2/Q3-VC still latest). SOTA table columns still 09-28..10-26; shift next cycle.
+
 Full table lives in state-of-the-art doc (columns now 08-24/09-05/09-14/09-21). Key 09-21 readings:
 - Hyperscaler capex: combined 2026 top-hyperscaler guidance ~$720-745B; capex now ~93% of hyperscaler operating cash flow (up from 33% in 2023) — FactSet. Compute pricing: Nebius +20% on-demand GPU price hike (2026-09-17); H100 spot ~13%/B200 ~8% above 36-mo forward (modest backwardation, not glut-pricing).
 - Enterprise adoption % — NEW dual-track: Census BTOS (randomly sampled) 19.8% national vs. McKinsey 88%/Stanford HAI ~70% (executive-survey, self-selected toward large sophisticated firms). Cite both going forward, the gap itself is a data point.

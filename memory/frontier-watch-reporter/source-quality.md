@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+2026-11-02 findings:
+- latent.space/news/ listing page then the individual issue URL (e.g. latent.space/p/ainews-gemini-4-carbon/) gave full bodies with AA numbers — fetch the issue, not just the list. Anthropic news page again good. Named-story searches (Mistral weights, S-1, Alphabet) worked; the OpenAI generic query returned junk. pasqualepillitteri.it and braindetox.kr are low quality. Run cost ~$0.55 with 9 searches and 3 fetches.
+
 2026-10-26 findings:
 - WebFetch https://www.anthropic.com/news works and lists dated posts (best primary check). openai.com/news returns 403.
 - news.smol.ai redirects to https://latent.space/news/ — fetching it gives a dated headline list per day (headlines only, no bodies). Best leading-edge index found; verify each headline with a follow-up search (Kimi 3.1 Pro and 722-math-papers did not verify).

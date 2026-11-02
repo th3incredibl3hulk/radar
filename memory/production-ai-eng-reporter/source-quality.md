@@ -46,5 +46,8 @@ metadata:
 - **Good in-window hits this cycle, worth rechecking early next time:** parlance-labs.com/blog (Hamel), openai.com/index (launch/incident posts), forbes.com/councils/forbestechcouncil (op-ed surfacing vendor research), dtex.ai/resources (i³ threat advisories — a security vendor worth adding to the guardrails/HITL beat alongside CSA).
 - **Confirmed low-signal again:** generic "AI agent guardrails/observability July 2026" WebSearch queries still return almost entirely SEO "20XX guide" content (atlan.com, montecarlo.ai, braintrust.dev/articles/* comparison pages, aimultiple.com) — continue to skip and go straight to named-source queries.
 
+## Update [2026-11-02]
+- news.smol.ai now 301s to latent.space/news/ (issues list fetchable, headlines only). Simon Willison home page is the best single weekly sweep: it surfaced 5 of 6 entries. WebSearch for generic "this week" queries returned only stale SEO content again.
+
 ## Update [2026-10-12]
 - WebFetch on simonwillison.net home, aisi.gov.uk/blog, hamel.dev, docs.langchain.com/langsmith/changelog returned dated, usable lists - fetch these directly first; generic WebSearch is SEO noise. news.smol.ai index still stale (~09-10).
