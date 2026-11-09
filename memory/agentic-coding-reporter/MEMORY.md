@@ -6,4 +6,4 @@
 - [Recurring Themes & Watch List](themes.md) — cross-cycle narrative threads to keep following
 - [Source Quality Notes](sources.md) — which sources delivered signal vs. noise this cycle
 
-Last report: 2026-11-02 (covered Oct 27–Nov 2). Best sources: primary changelogs (github.blog/changelog/label/copilot/, code.claude.com/docs/en/changelog, learn.chatgpt.com/docs/changelog) + simonwillison.net homepage. Generic web search returns stale listicles.
+Last report: 2026-11-09 (covered Nov 3–9). Claude Code latest 2.1.319, Codex CLI 0.167.0. Changelog pages (code.claude.com changelog, cursor.com/changelog, learn.chatgpt.com/docs/changelog) fetch well. Best sources: primary changelogs (github.blog/changelog/label/copilot/, code.claude.com/docs/en/changelog, learn.chatgpt.com/docs/changelog) + simonwillison.net homepage. Generic web search returns stale listicles.

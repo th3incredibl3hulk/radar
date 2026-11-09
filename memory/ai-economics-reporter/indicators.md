@@ -5,7 +5,9 @@ metadata:
   type: project
 ---
 
-2026-11-02 readings (newest): capex Q3 ~$227B (5 spenders), 2026 guide $803-828B; US GDP Q3 +3.4% (AI equip+software ~0.9-1.1pp, net exports -3.3pp); AWS +39%, Amazon TTM FCF -$42.4B; Fed 3.75-4.00%. Payrolls/Challenger/productivity/VC unchanged (Sept/Q2/Q3-VC still latest). SOTA table columns still 09-28..10-26; shift next cycle.
+2026-11-09 readings (newest): BLS Q3 prod +3.6% ann/+2.1% y/y, labor share 53.0%; Oct payrolls +165K UR 4.1%; Challenger YTD AI 121,401/617,189, Oct AI 1,265; Anthropic Q3 rev ~$17.0B; 11-05 Nvidia ~-9%, Nasdaq ~-5.5%. SOTA table now columns 10-05/10-26/11-02/11-09.
+
+2026-11-02 readings: capex Q3 ~$227B (5 spenders), 2026 guide $803-828B; US GDP Q3 +3.4% (AI equip+software ~0.9-1.1pp, net exports -3.3pp); AWS +39%, Amazon TTM FCF -$42.4B; Fed 3.75-4.00%. Payrolls/Challenger/productivity/VC unchanged (Sept/Q2/Q3-VC still latest). SOTA table columns still 09-28..10-26; shift next cycle.
 
 Full table lives in state-of-the-art doc (columns now 08-24/09-05/09-14/09-21). Key 09-21 readings:
 - Hyperscaler capex: combined 2026 top-hyperscaler guidance ~$720-745B; capex now ~93% of hyperscaler operating cash flow (up from 33% in 2023) — FactSet. Compute pricing: Nebius +20% on-demand GPU price hike (2026-09-17); H100 spot ~13%/B200 ~8% above 36-mo forward (modest backwardation, not glut-pricing).

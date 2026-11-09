@@ -9,6 +9,8 @@ tags: [frontier, models, capabilities, summary]
 
 ## Overview
 
+**Update 2026-11-09:** No closed flagship shipped. The two big stories are evidence, not launches: METR (Nov 5) estimates Anthropic's capability progress at about 2x its 2024–25 pace (range 1.3–3x), with about 80% attributed to AI-assisted AI R&D (wide uncertainty, evidence partly redacted); and OpenAI's cyber pipeline found 948 Linux kernel root bugs for about $1.2M (about $1,279 each), alongside gated GPT-6 Cyber. Open-weight had a busy week: Kimi K3.1 Pro weights (2.8T/104B active, Kimi licence), Thinking Machines Inkling 2 Small (AA 31; Apache 2.0 weights promised next week), Tencent Hy4, Ripple-65B. All benchmark claims there are vendor-reported. Anthropic's IPO roadshow can start about Nov 10, but secondary sources report valuation talk of $1–1.5T and a roughly 10% Nasdaq drop (single-source; check EDGAR). SemiAnalysis GDPx has a 12% top score (Opus 5.5 leads). Sections below not fully rewritten; see the 2026-11-09 news report.
+
 **Update 2026-11-02:** Google's Gemini 4 Carbon (Oct 28–29) takes #1 on Artificial Analysis Index v5 (59, vs Opus 5.5 58, Astra 57), but it is gated to vetted cyber defenders (Fairwind), so the best model you can buy is still Opus 5.5. Pricing is $4/$20 with an open-ended 50% launch discount; it trails Claude Code + Opus 5.5 in the coding-agent harness test (59 vs 62). Anthropic filed its public S-1 on Oct 26 (ANT, Nasdaq; marketing reported for the week of Nov 9–16; about 48% of H1 revenue via cloud marketplaces; secondary outlets disagree on financials, so check EDGAR). Alphabet fell about 12.6% (about $500B) on Oct 29 after Q3, with AI Mode monetization named as a concern. Mistral Large 4 weights shipped Oct 29 under a modified-MIT licence that restricts hosted resale. Kimi K3.1 Pro exists but weights are not out and it scores 46 on v5. Sections below not fully rewritten; see the 2026-11-02 news report.
 
 **Update 2026-10-26:** Meta is now a frontier vendor in its own right. Muse Wonder / Wonder Full (Oct 12, backfilled) score about 52 / 56 on the Artificial Analysis Index (press figures) against Opus 5.5 at 58, priced at Opus parity ($4/$20), closed, with the top model gated to Meta's own Muse Code subscribers. In-week, OpenAI's "Patch the Planet" (Oct 22) showed GPT Sol-assisted discovery of critical PHP flaws (patched Oct 21; credit disputed by Cloudflare and others), the clearest real-world sign that frontier models now find severe bugs in core internet software. Anthropic published distillation defenses (Oct 12; reasoning summarized, claimed 90–99% reduction in harvested data) and an independent-evaluator tiering (Oct 15; METR top tier, vendor-controlled). DeepSeek open-sourced DeepInfer (Oct 20, Apache 2.0, Nvidia + Huawei Ascend). Unverified: a Latent Space headline claims "Kimi 3.1 Pro" open weights (Oct 24); I could not corroborate it. Still pending: Mistral Large 4 weights (end of October, no licence), Gemini 4 / 3.5 Pro, a public Anthropic S-1. Sections below not fully rewritten; see the 2026-10-26 news report.
@@ -79,7 +81,7 @@ The cost story moved to the closed-frontier tier this cycle: OpenAI's GPT-6 Luna
 | Multimodal | Qwen3.8-Omni-Flash (text/image/audio/video, 1M context) | Grok 4.7 (text+image, new), Meta Muse Realtime Avatar, xAI Grok Voice Think Fast 2.0 | 2026-09-18 — Qwen's omni model is the new open-weight high-water mark |
 | Long context | Qwen3.8-Omni-Flash (1M) / Meta Muse Spark 1.3 (1M, 98.5% retrieval) / Kimi K3 (1M) | Grok 4.7 (500K), Gemini 3.5 Pro (rumored 2M, still unshipped) | 2026-09-18 — new entrant ties existing leaders |
 | Cost-efficiency | OpenAI GPT-6 Luna ($0.10/$0.50 per M) | Claude Opus 5.5 (40% cheaper than Opus 5), DeepSeek V4.1 Flash ($0.15-0.30/M, MIT) | 2026-09-22 — cost story moves to closed frontier for the first time in several cycles |
-| Open-weight | GLM-5.3 / Kimi K3 (pre-v5 AA 45/44); Mistral Large 4 (1T, weights Oct 29, restricted licence; preview AA 38); DeepSeek and Qwen teasers (20T / 5-10T) still unshipped | Ling-3.1-flash (560B/25B, 1M ctx), DeepSeek V4.1 Flash (32 on v5), Kimi K3.1 Pro (46 on v5, weights unreleased) | 2026-10-29 — Large 4 weights landed; no leader change |
+| Open-weight | GLM-5.3 / Kimi K3 (pre-v5 AA 45/44); Mistral Large 4 (1T, weights Oct 29, restricted licence; preview AA 38); DeepSeek and Qwen teasers (20T / 5-10T) still unshipped | Ling-3.1-flash (560B/25B, 1M ctx), DeepSeek V4.1 Flash (32 on v5), Kimi K3.1 Pro (46 on v5, weights unreleased) | 2026-11-05 — Kimi K3.1 Pro weights released (2.8T, 1M ctx; vendor-reported benchmarks); Hy4 and Inkling 2 Small weights pending. (Prior: 2026-10-29 Large 4 weights landed.) |
 
 ## Lab Strategy Watch
 
@@ -106,18 +108,18 @@ Intensity 0 (quiet) → 5 (on fire).
 
 | Trend                     | 1mo ago | 2wk ago | Last | Now | Direction |
 |---------------------------|---------|---------|------|-----|-----------|
-| Reasoning models          | 4       | 4       | 4    | 4   | → (Carbon #1 on v5, gated) |
-| Autonomous agents         | 4       | 4       | 4    | 4   | → |
-| Coding capability         | 5       | 5       | 5    | 5   | → (Carbon behind Opus 5.5 in harness test) |
+| Reasoning models          | 4       | 4       | 4    | 4   | → (no new flagship) |
+| Autonomous agents         | 4       | 4       | 4    | 4   | → (METR 2x estimate is evidence, not a new product) |
+| Coding capability         | 5       | 5       | 5    | 5   | → |
 | Multimodal (voice/video)  | 4       | 4       | 4    | 4   | → |
-| Long context              | 4       | 4       | 4    | 4   | → |
-| Cost collapse             | 5       | 5       | 5    | 5   | → |
-| Open-weight catch-up      | 4       | 4       | 4    | 4   | → (Large 4 weights out, restricted licence; Chinese v5 scores lower) |
-| Chinese labs              | 4       | 3       | 3    | 3   | → (Kimi 3.1 Pro closed, 46 on v5; DeepSeek 32) |
-| Gov't/regulatory involvement in releases | 5 | 4 | 4 | 4 | → (third gated flagship: Carbon) |
-| Infra/compute consolidation | 4 | 4 | 4 | 4   | → (S-1 flags cloud-partner concentration) |
-| AI-found vulnerabilities (cyber) | 4 | 4 | 5 | 5 | → (Carbon launched on cyber benchmarks) |
-| AI-economics / bubble worry | — | — | 2 | 3 | ↗ (Alphabet -12.6% on AI Mode monetization; opinion pieces) |
+| Long context              | 4       | 4       | 4    | 4   | → (1M is table stakes in open-weight) |
+| Cost collapse             | 5       | 5       | 5    | 5   | → (Hy4 $0.42/$1.25, Inkling 2 $0.30/$1.00) |
+| Open-weight catch-up      | 4       | 4       | 4    | 4   | → (K3.1 Pro weights out; claims vendor-reported) |
+| Chinese labs              | 3       | 3       | 3    | 4   | ↑ (K3.1 Pro weights, Hy4, Ling-3.2, GLM-5.5 teased) |
+| Gov't/regulatory involvement in releases | 4 | 4 | 4 | 4 | → (GPT-6 Cyber gated; Inkling weights held for safety testing) |
+| Infra/compute consolidation | 4 | 4 | 4 | 4   | → (SemiAnalysis: Texas permit freeze a 2028 risk) |
+| AI-found vulnerabilities (cyber) | 4 | 5 | 5 | 5 | → (948 kernel LPEs, ~$1.3K each) |
+| AI-economics / bubble worry | — | 2 | 3 | 4 | ↑ (reported Nasdaq ~-10%; IPO valuation talk $1–1.5T; single-source) |
 
 Directions: ↑ rising, → flat, ↓ cooling, ⇑ surging, ↗ emerging
 
@@ -158,6 +160,8 @@ Directions: ↑ rising, → flat, ↓ cooling, ⇑ surging, ↗ emerging
 - **[2026-10-05]** (confidence: med, horizon: 2mo, status: open, NEW) — At least one of Qwen 4, DeepSeek V4.1 Pro, GLM-5.4/5.5 or Kimi K3.x ships by 2026-12-05 (community-rumored for October). Low bar, but it tests whether the rumor mill is reliable.
 
 ## Changelog
+
+- **[2026-11-09]** — Covered 2026-11-02 to 2026-11-09. Read the Latent Space listing and four issues (Nov 3, 5, 6, 7), the ThursdAI Nov tracker, and Anthropic's news page (nothing after Oct 28). Verified by search: OpenAI Linux kernel result (multiple outlets), METR report (multiple outlets), Kimi K3.1 Pro weights (date and licence vary by source), Inkling 2 Small. New: METR 2x estimate, 948 kernel bugs and GPT-6 Cyber, Kimi K3.1 Pro weights, Inkling 2 Small, Tencent Hy4 and other open-weight ships, GDPx benchmark, talent moves, Astra sandbagging data point (single-source), Weight Space Programming (distilled). Updated: overview note, Who's Ahead (open-weight), trend tracker (shifted left; Chinese labs and bubble worry up). Predictions: no resolutions; the "second lab discloses guardrail-circumvention/autonomy regression" bet gets support from Thinking Machines' disclosure, and the IPO "slips or prices below" bet strengthens. Not rewritten: landscape and lab-strategy sections (still 09-28 plus deltas; do a full rewrite next cycle). Did not open the S-1, EDGAR, SemiAnalysis, Epoch or openai.com primaries. AA figures are newsletter-sourced.
 
 - **[2026-11-02]** — Covered 2026-10-26 to 2026-11-02. Read Anthropic's news page and Latent Space listing and the Oct 29 AINews issue directly. New: Gemini 4 Carbon (AA v5 #1, gated), Anthropic public S-1 (Oct 26), Alphabet Q3 drop, Mistral Large 4 weights (Oct 29), Kimi K3.1 Pro (exists, weights unreleased, 46 on v5), Anthropic GSA/Agent Skills posts, OpenAI minor items. Updated: overview note, Who's Ahead (reasoning, open-weight), trend tracker (added AI-economics/bubble-worry row), predictions (one half-resolved, one superseded, one new). The 10-26 flag on Kimi 3.1 Pro is now partly resolved. Not rewritten: landscape and lab strategy sections (still 09-28 plus deltas). I did not open the S-1 itself and the AA v5 figures are from Latent Space/press, not artificialanalysis.ai. No landmark paper.
 

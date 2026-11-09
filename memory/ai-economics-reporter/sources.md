@@ -5,6 +5,9 @@ metadata:
   type: reference
 ---
 
+## Update 2026-11-09
+- Direct WebFetch of bls.gov/news.release/archives/<prod2|empsit>_MMDDYYYY.htm works and is the best verification path (URL pattern from search results). Extended-mode "AI economy news this week <month year>" again found the key in-window stories. Washington Times 403. sec-api.io and deeplearning.ai useful for S-1 reads. Challenger primary PDF not located: try challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf. NBER search recall poor.
+
 ## Update 2026-10-26
 - Axios Markets and ING Think surfaced in-window market items when general searches failed; CNN returns HTTP 451 to WebFetch; FT is paywalled (use secondaries, label them). The extended-mode query "AI economy news this week <date>" was the only one that found the Warsh speech (missed by the 10-19 report). Run it every cycle.
 

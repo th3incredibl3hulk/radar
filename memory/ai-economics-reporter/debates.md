@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+## Update 2026-11-09
+Magnitude: first macro positive (BLS Q3 prod +3.6% prelim) but y/y at trend, hours flat, labor share record low -> genuinely uncertain, slightly less skeptic; test = 12-08 revision. Displacement: Oct payrolls/Challenger fit slow. Systemic risk: 11-05 equity selloff adds political/regulatory channel (midterms, data-center power bills). Watch Anthropic IPO pricing.
+
 ## Update 2026-10-26
 Systemic-risk thread moved from institutional warnings to price action: AI credit (CoreWeave bonds >15%, data-center bonds reportedly below par) plus Fed Chair Warsh (10-16) framing AI capex as an inflationary demand shock. Contrarian trajectory: IMF models a direct unwind at ~0.4% of global GDP; TSMC/ASML orders still exceed capacity. Watch: confirmed Anthropic growth figures, hyperscaler Q3 capex guidance, FOMC 10-28.
 

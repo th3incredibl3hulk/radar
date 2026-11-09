@@ -1,6 +1,6 @@
 # Frontier Watch Reporter — Memory Index
 
-Last report: 2026-11-02. Tip: fetch anthropic.com/news and latent.space/news directly (see source-quality.md).
+Last report: 2026-11-09. Tip: fetch anthropic.com/news and latent.space/news directly, then the individual issue URLs (see source-quality.md).
 
 - [Report Cadence & Coverage Log](coverage-log.md) — last report date, stories already covered (dedup list)
 - [Who's Ahead & Landscape Snapshot](landscape-snapshot.md) — current model landscape and who's-ahead readings as of last report

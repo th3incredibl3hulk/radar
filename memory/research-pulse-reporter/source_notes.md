@@ -40,6 +40,13 @@ metadata:
 - ground.news / the-decoder fetches returned old (Feb/Sept) material — check dates.
 - Cost: ~12 searches/fetches ≈ $0.4. WebSearch for generic "<lab> October 2026" is still near-useless.
 
+## 2026-11-09 cycle notes
+
+- anthropic.com/research index fetch again the best discovery step (7 dated posts); each post fetched in full for ~$0.01–0.02. Primary pages beat secondary: they corrected prior-cycle AISI numbers. Guessed slug (alignment-assessment-ukaisi) found via a lifeboat.com mirror.
+- huggingface.co/papers/trending fetch gave 2611 IDs with dates. arxiv.org/abs/<id> fetch works.
+- Generic "<lab> November 2026", Karpathy, Lambert, LeCun searches: nothing in-window (stale). Don't repeat; only checks with a named lead.
+- Cost: ~20 calls ≈ $0.45. Shell redirects (>>) into the repo prompt for approval; use Edit instead.
+
 ## Gotchas
 
 - OpenAI's openai.com/index/ pages still 403 the article-summarizer's fetch tool (unconfirmed this cycle, not retested, but assume still true). Rely on WebSearch snippets, or third-party technical coverage (e.g. Simon Willison's blog reliably summarizes OpenAI research posts in detail and is fetchable).

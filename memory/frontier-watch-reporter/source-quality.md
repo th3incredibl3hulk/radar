@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+2026-11-09 findings:
+- Same recipe worked: latent.space/news listing, then 4 issue pages (full bodies with numbers), ThursdAI releases page (thursdai.news/releases/2026-11) gave a dated table. Search verification: named stories (OpenAI kernel, METR, Kimi, Inkling) all corroborated; generic "new models this week" query is tracker junk. Anthropic news page had nothing new. Run cost ~$0.45.
+
 2026-11-02 findings:
 - latent.space/news/ listing page then the individual issue URL (e.g. latent.space/p/ainews-gemini-4-carbon/) gave full bodies with AA numbers — fetch the issue, not just the list. Anthropic news page again good. Named-story searches (Mistral weights, S-1, Alphabet) worked; the OpenAI generic query returned junk. pasqualepillitteri.it and braindetox.kr are low quality. Run cost ~$0.55 with 9 searches and 3 fetches.
 

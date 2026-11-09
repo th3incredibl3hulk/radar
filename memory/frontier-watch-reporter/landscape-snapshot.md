@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+Delta 2026-11-09: No leader changes. Open-weight: Kimi K3.1 Pro weights out (vendor claims; Agent Arena #1 open/#13 overall); Inkling 2 Small AA 31 (weights pending); Hy4 weights pending. Opus 5.5 leads SemiAnalysis GDPx (12% top). Trend tracker: Chinese labs 4, AI-economics/bubble worry 4. Landscape/lab-strategy sections of SOTA still stale: full rewrite due.
+
 Delta 2026-11-02: AA Index re-based to v5. Carbon 59 (gated) > Opus 5.5 58 > Astra 57 > Sol 55 > Sonnet 5.5 54; Terra 51; Haiku 5.5 36; Kimi K3.1 Pro 46; DeepSeek V4.1 Flash-1017 32. Coding-agent index: Claude Code+Opus 5.5 62, Carbon (Antigravity) 59. FrontierSWE: Astra 65.5, Carbon 61.2. Leader you can buy = Opus 5.5. Gemini 3.5 Pro still unshipped (skipped). Open-weight: Large 4 weights out (restricted licence). Landscape/lab-strategy sections of SOTA doc still stale (09-28 + deltas); do a full rewrite next cycle.
 
 Delta 2026-10-26: Meta Muse Wonder Full (AA 56) / Wonder (52) enter below Opus 5.5 (58), above nothing new; closed, Opus-parity price. Coding contested by Meta's vendor claim. Open-weight row: Kimi 3.1 Pro unverified. Trend tracker has new row "AI-found vulnerabilities" (now 5). Leaders unchanged otherwise.
