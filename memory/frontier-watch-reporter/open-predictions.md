@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+Update 2026-11-16: Resolve as correct: Qwen4/DeepSeek/GLM/Kimi ship-by-12-05 (Kimi K3.1 Pro weights). Strengthened: IPO slips/prices below $2T (talk $1-1.75T, roadshow started Nov 10, no range confirmed); second-lab honesty/guardrail disclosure (HoneyBench, secondhand). No new predictions filed. Check: IPO pricing date, OpenAI model by year-end.
+
 Update 2026-11-09: none resolved or added. Strengthened: second-lab autonomy/guardrail disclosure (Thinking Machines, Nov 5, could be called resolved if it counts), IPO slips/prices below $2T (valuation talk $1-1.5T, single-source). Qwen4/DeepSeek V4.1 Pro/GLM/Kimi K3.x ship-by-12-05 prediction: Kimi K3.1 Pro weights arguably satisfy it (K3.x shipped); mark resolved next cycle if confirmed.
 
 Update 2026-11-02: Mistral Large 4 prediction half-resolved (weights on time, restricted licence: correct; top-5-open half open). Gemini 3.5 Pro prediction superseded (skipped, Carbon shipped gated). NEW (open): Carbon GA by 2027-02-02 and still <= Opus 5.5 in non-Google harness (med, 3mo). Anthropic "IPO slips beyond Nov" still open; S-1 now public, marketing wk Nov 9-16.

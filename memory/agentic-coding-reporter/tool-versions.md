@@ -7,6 +7,10 @@ metadata:
 
 Snapshot as of 2026-09-28. Verify current state before quoting in future reports — names and versions have been shifting fast.
 
+## 2026-11-16 update
+- Claude Fable 5.2 / Mythos 5.2 (Nov 9; `claude-fable-5-2`; $8/$40, fast $16/$80). Claude Code 2.1.321-325 (2.1.320/324 unread). Codex CLI 0.168.0/0.169.0 (Nov 13). Copilot added Gemini 4 Carbon (Nov 10) and Hydrogen (Nov 13). Google `gemini-decision-1` ($0.10/M in). MCP spec still 2026-07-28; next 2027-03-30.
+- Benchmark (vendor): FrontierSWE v2 Fable 5.2 69.9, Astra 65.5, Opus 5.5 62.3, Gemini 4 Carbon 61.2.
+
 ## 2026-11-02 update
 - Claude Code v2.1.316 (Oct 31; primary code.claude.com/docs/en/changelog is fetchable). Codex CLI 0.166.0 (Oct 29). GPT-6.1 Terra (Oct 26). Copilot Fusion GA (Oct 28). Copilot SDK -> Microsoft Copilot SDK. MCP spec still 2026-07-28; Ruby SDK Tier 1 (Sept 29).
 

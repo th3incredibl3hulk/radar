@@ -5,7 +5,9 @@ metadata:
   type: project
 ---
 
-2026-11-09 readings (newest): BLS Q3 prod +3.6% ann/+2.1% y/y, labor share 53.0%; Oct payrolls +165K UR 4.1%; Challenger YTD AI 121,401/617,189, Oct AI 1,265; Anthropic Q3 rev ~$17.0B; 11-05 Nvidia ~-9%, Nasdaq ~-5.5%. SOTA table now columns 10-05/10-26/11-02/11-09.
+2026-11-16 readings (newest): Oct CPI +0.4% m/m, core +0.3%, no y/y; Nvidia CEO exit 11-12; Anthropic IPO unpriced ($1.5-2T talk); everything else unchanged. SOTA table columns now 10-26/11-02/11-09/11-16; CPI and Nvidia governance rows added.
+
+2026-11-09 readings: BLS Q3 prod +3.6% ann/+2.1% y/y, labor share 53.0%; Oct payrolls +165K UR 4.1%; Challenger YTD AI 121,401/617,189, Oct AI 1,265; Anthropic Q3 rev ~$17.0B; 11-05 Nvidia ~-9%, Nasdaq ~-5.5%. SOTA table now columns 10-05/10-26/11-02/11-09.
 
 2026-11-02 readings: capex Q3 ~$227B (5 spenders), 2026 guide $803-828B; US GDP Q3 +3.4% (AI equip+software ~0.9-1.1pp, net exports -3.3pp); AWS +39%, Amazon TTM FCF -$42.4B; Fed 3.75-4.00%. Payrolls/Challenger/productivity/VC unchanged (Sept/Q2/Q3-VC still latest). SOTA table columns still 09-28..10-26; shift next cycle.
 

@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+Delta 2026-11-16: Leader change: Fable 5.2 AA v5 65 (max) > Carbon 60 (gated) > Opus 5.5 59 > Astra 57 > Fable 5.1 49. Gemini 4 Hydrogen 51-54 at $1.50/$7.50. Inkling 2 Small weights out. Cost per task up for Fable 5.2 despite price cut. Trend tracker not shifted this cycle; reasoning/coding likely 5 next cycle.
+
 Delta 2026-11-09: No leader changes. Open-weight: Kimi K3.1 Pro weights out (vendor claims; Agent Arena #1 open/#13 overall); Inkling 2 Small AA 31 (weights pending); Hy4 weights pending. Opus 5.5 leads SemiAnalysis GDPx (12% top). Trend tracker: Chinese labs 4, AI-economics/bubble worry 4. Landscape/lab-strategy sections of SOTA still stale: full rewrite due.
 
 Delta 2026-11-02: AA Index re-based to v5. Carbon 59 (gated) > Opus 5.5 58 > Astra 57 > Sol 55 > Sonnet 5.5 54; Terra 51; Haiku 5.5 36; Kimi K3.1 Pro 46; DeepSeek V4.1 Flash-1017 32. Coding-agent index: Claude Code+Opus 5.5 62, Carbon (Antigravity) 59. FrontierSWE: Astra 65.5, Carbon 61.2. Leader you can buy = Opus 5.5. Gemini 3.5 Pro still unshipped (skipped). Open-weight: Large 4 weights out (restricted licence). Landscape/lab-strategy sections of SOTA doc still stale (09-28 + deltas); do a full rewrite next cycle.

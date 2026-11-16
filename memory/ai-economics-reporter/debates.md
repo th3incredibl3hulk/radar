@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+## Update 2026-11-16
+No shift in magnitude/displacement/distribution (no new Tier 1 evidence). Systemic-risk thread gains a governance channel (Nvidia CEO exit) and CPI/electricity keeps the inflationary-shock framing alive. Watch: Nvidia 11-17 print, Anthropic pricing vs Van Nieuwerburgh revenue hurdle, 12-08 productivity revision, 12-09 FOMC.
+
 ## Update 2026-11-09
 Magnitude: first macro positive (BLS Q3 prod +3.6% prelim) but y/y at trend, hours flat, labor share record low -> genuinely uncertain, slightly less skeptic; test = 12-08 revision. Displacement: Oct payrolls/Challenger fit slow. Systemic risk: 11-05 equity selloff adds political/regulatory channel (midterms, data-center power bills). Watch Anthropic IPO pricing.
 

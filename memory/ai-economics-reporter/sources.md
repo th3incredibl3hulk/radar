@@ -5,6 +5,9 @@ metadata:
   type: reference
 ---
 
+## Update 2026-11-16
+- Verifying an aggregator's extraordinary claim via SEC EDGAR (WebSearch "<company> 8-K <event> <date>" then WebFetch the sec.gov URL) worked: the Huang resignation looked implausible but was real. Standard search alone said "no reports", so don't dismiss aggregator claims; check the filing. BLS CPI archive URL pattern cpi_MMDDYYYY.htm works. Newsletters (Neuron, Neo Reports) are good discovery but carry unverified claims (Barr speech, Fed 87%). /tmp writes are blocked in this sandbox; scratch scripts must go in the repo and rm needs approval.
+
 ## Update 2026-11-09
 - Direct WebFetch of bls.gov/news.release/archives/<prod2|empsit>_MMDDYYYY.htm works and is the best verification path (URL pattern from search results). Extended-mode "AI economy news this week <month year>" again found the key in-window stories. Washington Times 403. sec-api.io and deeplearning.ai useful for S-1 reads. Challenger primary PDF not located: try challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf. NBER search recall poor.
 

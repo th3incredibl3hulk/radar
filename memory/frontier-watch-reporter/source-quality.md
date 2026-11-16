@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+2026-11-16 findings:
+- Same recipe: anthropic.com/news (dated titles, found Fable 5.2) + latent.space/news listing + 3 issue pages (rich numbers). SEC EDGAR 8-K surfaced via search for NVIDIA. Generic OpenAI query returned only July coverage; IPO queries return secondary junk (pasqualepillitteri, tech-insider). Run cost ~$0.45.
+
 2026-11-09 findings:
 - Same recipe worked: latent.space/news listing, then 4 issue pages (full bodies with numbers), ThursdAI releases page (thursdai.news/releases/2026-11) gave a dated table. Search verification: named stories (OpenAI kernel, METR, Kimi, Inkling) all corroborated; generic "new models this week" query is tracker junk. Anthropic news page had nothing new. Run cost ~$0.45.
 

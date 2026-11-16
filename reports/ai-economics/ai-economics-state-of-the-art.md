@@ -1,6 +1,6 @@
 ---
 title: AI Economics — State of the Art
-date: 2026-11-09
+date: 2026-11-16
 author: AI Economics Reporter Agent
 tags: [ai, economics, labor, productivity, summary]
 ---
@@ -9,7 +9,9 @@ tags: [ai, economics, labor, productivity, summary]
 
 ## Overview
 
-This cycle (2026-11-09) the productivity test our last report left open came back positive for one quarter, and markets repriced the same week. BLS preliminary Q3 nonfarm productivity was +3.6% annualized (consensus 2.8%; output +3.7%, hours +0.1%; Q2 revised up to 2.1%), but y/y is 2.1%, roughly trend, and the labor share hit 53.0%, the lowest since 1947: capital-intensive output growth, not yet broad evidence that AI causes it. October payrolls were +165K (consensus ~65K, UR 4.1%) with professional services +70K and Information flat, and Challenger's AI-cited cuts fell to a 2026 monthly low (~1.3K, secondary-sourced), so the displacement signal is cooling in the data. On 11-05 AI equities sold off sharply (Nvidia ~-9%, Nasdaq ~-5.5%; $1.4-2.5T lost by conflicting estimates) after the midterms, with regulatory/data-center-politics risk the most-cited trigger (disputed). Anthropic's amended S-1 (11-02) gave first public lab financials (Q3 revenue ~$17.0B, small operating loss, ~$895B of commitments; secondary read), with IPO terms still blank. Open: does Q3 productivity survive revision (12-08), does the equity drop persist, and does the Anthropic IPO price at all.
+This cycle (2026-11-16) was a thin Tier 1 window with one verified shock: Nvidia's 8-K (2026-11-12) says CEO Jensen Huang resigned effective immediately, with CFO Colette Kress interim CEO, Harvey Jones the first Board Chair, and no reason given; Q3 FY27 results are due 11-17 against a $108B guide. Secondary-only reports of a neocloud selloff (Nebius ~-17%, CoreWeave ~-7%) and broker target cuts are unconfirmed. BLS October CPI (11-10) was +0.4% m/m, core +0.3%, electricity +0.9%, with no y/y figures because Oct 2025 data was not collected, which keeps the Warsh "AI as inflationary shock" thread live ahead of the 12-09 FOMC. The Anthropic IPO is still unpriced (no public range; $1.5–2T press talk vs. $965B last round). No new NBER/named-economist paper found; the magnitude and displacement debates are unchanged.
+
+Prior cycle (2026-11-09), kept for context: the productivity test our last report left open came back positive for one quarter, and markets repriced the same week. BLS preliminary Q3 nonfarm productivity was +3.6% annualized (consensus 2.8%; output +3.7%, hours +0.1%; Q2 revised up to 2.1%), but y/y is 2.1%, roughly trend, and the labor share hit 53.0%, the lowest since 1947: capital-intensive output growth, not yet broad evidence that AI causes it. October payrolls were +165K (consensus ~65K, UR 4.1%) with professional services +70K and Information flat, and Challenger's AI-cited cuts fell to a 2026 monthly low (~1.3K, secondary-sourced), so the displacement signal is cooling in the data. On 11-05 AI equities sold off sharply (Nvidia ~-9%, Nasdaq ~-5.5%; $1.4-2.5T lost by conflicting estimates) after the midterms, with regulatory/data-center-politics risk the most-cited trigger (disputed). Anthropic's amended S-1 (11-02) gave first public lab financials (Q3 revenue ~$17.0B, small operating loss, ~$895B of commitments; secondary read), with IPO terms still blank. Open: does Q3 productivity survive revision (12-08), does the equity drop persist, and does the Anthropic IPO price at all.
 
 Prior cycle (2026-11-02), kept for context: the buildout showed up in official statistics. US Q3 GDP (advance, 2026-10-29) grew 3.4% annualized, with information-processing equipment and software contributing ~0.9–1.1pp (sources differ; unverified against BEA tables) and record $83B-annualized data-center investment, but net exports subtracted ~3.3pp on AI-equipment imports. Q3 hyperscaler capex was ~$227B (+20% QoQ) against a $803–828B 2026 guide; AWS accelerated to +39% while Amazon's TTM free cash flow went to -$42.4B. Microsoft reportedly trimmed 2026 capex to ~$170B on delayed third-party capacity, so supply is now a binding constraint. The Fed held at 3.75–4.00% on 10-28 (10–2, both dissents for a hike), so the AI investment boom is now an input to the rate path. No new Tier 1 academic AI papers and no Challenger/BLS October data this cycle (due ~11-05/06). Alphabet/Meta/Microsoft Q3 detail unverified.
 
@@ -143,24 +145,26 @@ Atlanta Fed proposes a tax on automation-derived profits paired with subsidies f
 
 ## Economic Indicators Tracker
 
-*Tracker note (2026-11-09): columns shifted; now 10-05 / 10-26 / 11-02 / 11-09. Older readings are in prior reports and the changelog. "Unchanged" = no fresher data located, not confirmed static.*
+*Tracker note (2026-11-16): columns shifted; now 10-26 / 11-02 / 11-09 / 11-16. Older readings are in prior reports and the changelog. "Unchanged" = no fresher data located, not confirmed static.*
 
-| Indicator | 2026-10-05 | 2026-10-26 | 2026-11-02 | 2026-11-09 | Direction | Source |
+| Indicator | 2026-10-26 | 2026-11-02 | 2026-11-09 | 2026-11-16 | Direction | Source |
 |-----------|-----------|-----------|-----------|-----------|-----------|--------|
-| Global AI VC funding (Q) | Crunchbase Q3: $159B (AI $102B, 64%); 27 $1B+ rounds | unchanged | unchanged | unchanged (Q4 data due Jan) | ⇑ | Crunchbase / PitchBook |
-| Hyperscaler AI capex | Oracle RPO $664B, FCF -$5B (provisional) | TSMC 2026 capex $60-64B; ASML supply short through 2028 | Q3 ~$227B (+20% QoQ); 2026 guide $803-828B | unchanged | ⇑ | Company filings / HL / Goldman |
-| Enterprise AI adoption % | unchanged | unchanged | unchanged | unchanged (BTOS ~19.8% vs. exec surveys 70-88%) | ↕ | Census BTOS / McKinsey |
+| Global AI VC funding (Q) | unchanged (Crunchbase Q3 $159B, AI 64%) | unchanged | unchanged | unchanged (Q4 data due Jan) | ⇑ | Crunchbase / PitchBook |
+| Hyperscaler AI capex | TSMC 2026 capex $60-64B; ASML supply short through 2028 | Q3 ~$227B (+20% QoQ); 2026 guide $803-828B | unchanged | CoreWeave Q3 capex $14.5B, Nebius 2027 capex $40-45B (secondary, unverified); Nvidia Q3 due 11-17 | ⇑ | Company filings / secondary |
+| Enterprise AI adoption % | unchanged | unchanged | unchanged (BTOS ~19.8% vs. exec surveys 70-88%) | unchanged | ↕ | Census BTOS / McKinsey |
 | AI job postings / exposure | unchanged | unchanged | unchanged | unchanged | ⇑ | Indeed / BLS |
-| AI-cited layoffs (Challenger) | Sept: AI 3,961 (9%); YTD ~120K | unchanged | unchanged | Oct: AI 1,265 (monthly 2026 low, per secondary); YTD 121,401 of 617,189 (~20%); YTD cuts -44% y/y; figures internally inconsistent | ↓ (cooling) | Challenger via HCAmag |
-| BLS productivity (nonfarm) | Q2 +1.4% q/q, +2.2% y/y | unchanged | unchanged | **Q3 prelim +3.6% q/q ann., +2.1% y/y; Q2 revised to 2.1%; labor share 53.0% (record low); revision due 12-08** | ⇑ (one prelim quarter) | BLS |
-| Nonfarm payrolls | Sept +29K, UR 4.2% | unchanged | unchanged | **Oct +165K (cons. ~65K), UR 4.1%; Aug rev. +186K, Sep rev. +60K; Information -1K; Prof/biz svcs +70K** | ↑ (noisy; 12-mo avg 48K) | BLS |
-| AI startup valuations | OpenAI talks ~$1.2-1.4T (reported) | unchanged | Anthropic $965B (last round) | Anthropic IPO talk $1.2-2T (conflicting); roadshow timing doubted; OpenAI raise reports conflict | ⇑ (unconfirmed) | Reuters via secondary |
-| Anthropic financials (NEW) | n/a | n/a | n/a | S-1/A: Q3 rev ~$17.0B, 9-mo ~$33.2B, Q3 op. loss ~$567M, commitments ~$895B (secondary read) | ↗ | SEC filing via sec-api.io |
-| AI infra equity valuations | Fwd P/E 22x (Goldman, Sept) | CoreWeave bonds >15%; Nasdaq >3% off high | unchanged | 11-05: Nvidia ~-9%, Nasdaq ~-5.5%, $1.4-2.5T lost (conflicting); partial rebound 11-06 | ↓ | Press / Goldman |
-| US GDP / AI contribution (NEW) | n/a | ING: AI capex 36-50% of growth | Q3 +3.4% adv.; AI equip+software ~0.9-1.1pp; net exports -3.3pp | unchanged (2nd estimate pending) | ⇑ | BEA / FT Portfolios |
-| Fed policy rate | n/a | Hike in Sept; Warsh 10-16 | 3.75-4.00%, 10-2 hold (2 hike dissents), Dec hike priced | unchanged (next FOMC 12-09) | → | FOMC |
-| Central-bank AI systemic-risk chorus | Cook labor-risk framing | IMF joined; Warsh "shock" | No new entrant | No new entrant; political/regulatory risk surfaced in equities | ↕ | Fed / BoE / ECB / BIS / IMF |
-| Firm-level productivity (academic) | Graduate-outcome studies (mixed) | unchanged | unchanged | unchanged (no new Tier 1 paper found) | ↗ | NBER |
+| AI-cited layoffs (Challenger) | unchanged | unchanged | Oct: AI 1,265; YTD 121,401 of 617,189 (~20%); inconsistent, secondary | unchanged (Nov due early Dec; primary PDF still not fetched) | ↓ (cooling) | Challenger via HCAmag |
+| BLS productivity (nonfarm) | unchanged | unchanged | Q3 prelim +3.6% ann., +2.1% y/y; labor share 53.0% | unchanged (revision 12-08) | ⇑ (one prelim quarter) | BLS |
+| Nonfarm payrolls | unchanged | unchanged | Oct +165K, UR 4.1% | unchanged (Nov report due early Dec) | ↑ (noisy) | BLS |
+| CPI (NEW) | Sept 3.7% y/y headline, core 2.6% (secondary) | n/a | n/a | **Oct +0.4% m/m, core +0.3%; electricity +0.9%; no y/y (Oct 2025 not collected)** | ↑ | BLS |
+| AI startup valuations | unchanged | Anthropic $965B (last round) | IPO talk $1.2-2T (conflicting) | IPO talk $1.5-2T, institutions $1.5-1.6T; no price range | ⇑ (unconfirmed) | Press |
+| Anthropic financials | n/a | n/a | S-1/A: Q3 rev ~$17.0B, op. loss ~$567M, commitments ~$895B | Compute spend Q3 $18.81B vs $4.38B (secondary) | ↗ | SEC filing via secondaries |
+| AI infra equity valuations | CoreWeave bonds >15%; Nasdaq >3% off high | unchanged | 11-05: Nvidia ~-9%, Nasdaq ~-5.5% | 11-12: Nvidia CEO exit; Nebius ~-17%, CoreWeave ~-7% (unverified) | ↓ | Press |
+| US GDP / AI contribution | ING: AI capex 36-50% of growth | Q3 +3.4% adv.; AI equip+software ~0.9-1.1pp | unchanged | unchanged (2nd estimate pending) | ⇑ | BEA |
+| Fed policy rate | Hike in Sept; Warsh 10-16 | 3.75-4.00% hold | unchanged | unchanged (FOMC 12-09) | → | FOMC |
+| Central-bank AI systemic-risk chorus | IMF joined; Warsh "shock" | No new entrant | No new entrant | No new entrant (Fed survey "87%" claim unverified) | ↕ | Fed / BoE / ECB / BIS / IMF |
+| Firm-level productivity (academic) | unchanged | unchanged | unchanged | unchanged (no new Tier 1 paper found) | ↗ | NBER |
+| Nvidia governance (NEW) | n/a | n/a | n/a | CEO Huang resigned 11-12 (8-K); interim CEO Kress | ↗ | SEC 8-K |
 
 Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
@@ -168,6 +172,8 @@ Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
 ## Predictions & Bets
 
+- **[2026-11-16]** (Tier 2/3, scenario analysis, 2032 horizon) — Columbia's Van Nieuwerburgh (Brookings): ~$10.3T US AI infrastructure investment 2025–2032 needs ~$3.7T/yr AI revenue (~80% CAGR) to earn a 10% unlevered return. A scenario, not a prediction. Relevant to the Anthropic IPO test (valuation talk $1.5–2T).
+- **[2026-11-17]** (test pending) — Nvidia Q3 FY27 under interim CEO: guide $108B ±2%. Test: print vs. guide, Q4 guide, and any CEO-search news.
 - **[2026-11-09]** (low confidence, near-term, Tier 3 press) — Anthropic IPO: reports of a mid-November roadshow and ~$100B raise at $1.2-2T (conflicting), vs. $965B last round; Reuters says investors doubt the timing. Test: whether pricing occurs before Thanksgiving and at what valuation vs. S-1 commitments (~$895B).
 - **[2026-11-05]** (Tier 1 data, test pending) — BLS Q3 productivity +3.6% prelim: test is the 12-08 revision and the Q4 print; trend-bulls need sustained >2.5%.
 - **[2026-10-29]** (medium confidence, 2027–28, Tier 3 company guidance) — Amazon/Jassy: AWS growth >40% in both 2027 and 2028; Alphabet CFO: 2027 capex to "increase significantly"; Amazon CEO: "meaningfully more." Test: whether Q4 implied capex ($247–272B) is met and AWS growth holds while FCF stays negative.
@@ -192,6 +198,7 @@ Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
 ## Changelog
 
+- **[2026-11-16]** — Nvidia CEO Huang resigned (SEC 8-K verified; interim CEO Kress, Board Chair Jones, reason not given); Nvidia Q3 due 11-17. Oct CPI +0.4%/core +0.3%, electricity +0.9%, no y/y (BLS). Anthropic IPO still unpriced; valuation talk conflicting. Neocloud selloff/capex forecasts and Fed-survey "87%" and Barr-speech claims left unverified. Contrarian Take on Anthropic valuation using Van Nieuwerburgh's revenue-hurdle scenario. Tracker columns shifted to 10-26/11-02/11-09/11-16; added CPI and Nvidia governance rows. No new Tier 1 academic papers. 4 entries covering 2026-11-09 to 2026-11-16.
 - **[2026-11-09]** — BLS Q3 productivity +3.6% (prelim; Q2 revised to 2.1%; labor share record-low 53.0%) added as first macro test result, with Contrarian Take (hours flat, y/y at trend, capex-driven output, noise). October payrolls +165K, Challenger Oct (AI monthly low; data inconsistency flagged), 11-05 AI equity selloff (cause disputed), Anthropic S-1/A financials (secondary read). Tracker columns shifted to 10-05/10-26/11-02/11-09; added Anthropic financials indicator and Fed rate row. No new Tier 1 academic papers found. 5 entries covering 2026-11-02 to 2026-11-09.
 - **[2026-11-02]** — Q3 earnings/GDP week: five-spender capex ~$227B (+20% QoQ), 2026 guide $803–828B (at/above Goldman's $800B); AWS +39%, Amazon TTM FCF -$42.4B; Microsoft ~$170B 2026 capex on capacity delays (supply-constrained); US Q3 GDP +3.4% with AI equipment/software ~0.9–1.1pp and net exports -3.3pp; Fed 10–2 hold with two hike dissents. Contrarian Take on the GDP headline (import leakage, crowding-out). Magnitude debate: capex side strengthens, productivity side untested until BLS Q3 productivity. Unconfirmed items flagged: Alphabet/Meta/Microsoft Q3 detail, Anthropic IPO date. Tracker columns shifted. 5 entries covering 2026-10-26 to 2026-11-02.
 
