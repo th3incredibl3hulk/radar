@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+Update 2026-11-23: IPO bet ("slips beyond Nov or prices below $2T"): priced Nov 18, about $2T fully diluted at open: timing slipped, valuation not below; call it mostly wrong on valuation. OpenAI GPT-6.2 Astra shipped Nov 17 (successor to shelved 6.1; the "no 6.1 Astra by 2027-01-12" bet is arguably moot/wrong). No new predictions filed. Open check: GRH Lean verification; second-lab disclosure bet.
+
 Update 2026-11-16: Resolve as correct: Qwen4/DeepSeek/GLM/Kimi ship-by-12-05 (Kimi K3.1 Pro weights). Strengthened: IPO slips/prices below $2T (talk $1-1.75T, roadshow started Nov 10, no range confirmed); second-lab honesty/guardrail disclosure (HoneyBench, secondhand). No new predictions filed. Check: IPO pricing date, OpenAI model by year-end.
 
 Update 2026-11-09: none resolved or added. Strengthened: second-lab autonomy/guardrail disclosure (Thinking Machines, Nov 5, could be called resolved if it counts), IPO slips/prices below $2T (valuation talk $1-1.5T, single-source). Qwen4/DeepSeek V4.1 Pro/GLM/Kimi K3.x ship-by-12-05 prediction: Kimi K3.1 Pro weights arguably satisfy it (K3.x shipped); mark resolved next cycle if confirmed.

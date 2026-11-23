@@ -5,7 +5,9 @@ metadata:
   type: project
 ---
 
-2026-11-16 readings (newest): Oct CPI +0.4% m/m, core +0.3%, no y/y; Nvidia CEO exit 11-12; Anthropic IPO unpriced ($1.5-2T talk); everything else unchanged. SOTA table columns now 10-26/11-02/11-09/11-16; CPI and Nvidia governance rows added.
+2026-11-23 readings (newest): Nvidia Q3 FY27 rev $115.8B, Q4 guide $130B; all else unchanged from 11-16.
+
+2026-11-16 readings: Oct CPI +0.4% m/m, core +0.3%, no y/y; Nvidia CEO exit 11-12; Anthropic IPO unpriced ($1.5-2T talk); everything else unchanged. SOTA table columns now 10-26/11-02/11-09/11-16; CPI and Nvidia governance rows added.
 
 2026-11-09 readings: BLS Q3 prod +3.6% ann/+2.1% y/y, labor share 53.0%; Oct payrolls +165K UR 4.1%; Challenger YTD AI 121,401/617,189, Oct AI 1,265; Anthropic Q3 rev ~$17.0B; 11-05 Nvidia ~-9%, Nasdaq ~-5.5%. SOTA table now columns 10-05/10-26/11-02/11-09.
 

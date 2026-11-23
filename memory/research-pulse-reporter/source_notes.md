@@ -47,6 +47,12 @@ metadata:
 - Generic "<lab> November 2026", Karpathy, Lambert, LeCun searches: nothing in-window (stale). Don't repeat; only checks with a named lead.
 - Cost: ~20 calls ≈ $0.45. Shell redirects (>>) into the repo prompt for approval; use Edit instead.
 
+## 2026-11-23 cycle notes
+
+- This run had NO WebFetch (only WebSearch; template forbids sub-agents). Result: quiet-period report. Check tool availability first; if no fetch, say so in the report.
+- Extended WebSearch surfaced leads but several were wrong or misdated (Pachocki "Nov 22" was really Sept 6; "GPT-6.2" uncorroborated). Single-source aggregator/crypto-news items: verify with a second search before reporting.
+- Cost: ~13 searches ≈ $0.35.
+
 ## Gotchas
 
 - OpenAI's openai.com/index/ pages still 403 the article-summarizer's fetch tool (unconfirmed this cycle, not retested, but assume still true). Rely on WebSearch snippets, or third-party technical coverage (e.g. Simon Willison's blog reliably summarizes OpenAI research posts in detail and is fetchable).

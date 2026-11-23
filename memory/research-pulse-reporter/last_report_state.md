@@ -5,9 +5,11 @@ metadata:
   type: project
 ---
 
-Last report: 2026-11-09, covering window 2026-10-26 to 2026-11-09.
+Last report: 2026-11-23 (quiet period, zero entries), covering window 2026-11-09 to 2026-11-23. Next cycle: search from 2026-11-23 forward, BUT the Nov 9–23 gap was not read from primary sources, so re-check the Anthropic index for posts dated Nov 9–23 and report any found.
 
-**Why:** Research Pulse reports must not re-cover stories from prior reports. Next cycle should search from 2026-11-09 forward only (max 2 weeks).
+**2026-11-23 unverified leads (check, don't cite):** Crypto Briefing "GPT-6.2 Astra reasoning-extraction 54.0%→0.2% (Nov 20)" (no corroboration); CASRAI "OpenAI CoT monitorability study Nov 10" (no primary); "Claude black-hole physics" (Pulse.bot headline, no primary). Pachocki "An Alien Mind" is Sept 6, out of window. NeurIPS 2026 awards pending (~Nov 26 precedent).
+
+**Why:** Research Pulse reports must not re-cover stories from prior reports.
 
 **How to apply:** Check this date first (also glob reports/research-pulse/ — this file was stale once before). Prior-cycle items are in those report files.
 

@@ -9,6 +9,8 @@ tags: [frontier, models, capabilities, summary]
 
 ## Overview
 
+**Update 2026-11-23:** Anthropic IPO'd (priced Nov 18 at $83, $81.3B raised, record; opened $111.50, closed +17% on day one; about $2T fully diluted). OpenAI shipped GPT-6.2 Astra ($8/$40, AA v5 62) and Sol ($2/$10) on Nov 17; Google shipped Gemini 4 Neon ($3/$15, AA 61, broadly available) on Nov 18. Fable 5.2 (65) stays #1, but the gap narrowed and both rivals are far cheaper per task, so the contest is now cost-per-task. An Anthropic-authored, Claude-assisted Lean proof of the Generalized Riemann Hypothesis (Nov 16) is unverified. Microsoft MAI Code 2 (Ignite) claims 96% of Opus 5.5 at 5% cost (vendor). NVIDIA: $115.8B quarter; board says it will not reinstate Huang. Figures are AINews-sourced, not checked on artificialanalysis.ai or openai.com. Landscape and lab-strategy sections below remain the 09-28 baseline plus deltas; full rewrite still overdue. See the 2026-11-23 news report.
+
 **Update 2026-11-16:** Claude Fable 5.2 / Mythos 5.2 (Nov 9) retook #1 on AA Index v5 at 65 (Carbon 60, Opus 5.5 59, Astra 57); $8/$40 per M, but per-task cost rose (SemiAnalysis GDPx $88 vs $67; AA about 2.6x Opus 5.5). Figures are from the AINews digest, not verified on artificialanalysis.ai. Google shipped Gemini 4 Hydrogen (AA 51–54, $1.50/$7.50) and Gemini Decision-1 (one-pass "decision model", $0.10/M input). Thinking Machines released Inkling 2 Small weights (Apache 2.0, 594B/17B active). Anthropic's IPO roadshow began Nov 10 with no confirmed price range (valuation talk $1–1.75T). NVIDIA's 8-K says Jensen Huang stepped down; Kress is interim CEO (reason unconfirmed). No OpenAI model found. Landscape and lab-strategy sections below are still the 09-28 baseline plus deltas; see the 2026-11-16 news report.
 
 **Update 2026-11-09:** No closed flagship shipped. The two big stories are evidence, not launches: METR (Nov 5) estimates Anthropic's capability progress at about 2x its 2024–25 pace (range 1.3–3x), with about 80% attributed to AI-assisted AI R&D (wide uncertainty, evidence partly redacted); and OpenAI's cyber pipeline found 948 Linux kernel root bugs for about $1.2M (about $1,279 each), alongside gated GPT-6 Cyber. Open-weight had a busy week: Kimi K3.1 Pro weights (2.8T/104B active, Kimi licence), Thinking Machines Inkling 2 Small (AA 31; Apache 2.0 weights promised next week), Tencent Hy4, Ripple-65B. All benchmark claims there are vendor-reported. Anthropic's IPO roadshow can start about Nov 10, but secondary sources report valuation talk of $1–1.5T and a roughly 10% Nasdaq drop (single-source; check EDGAR). SemiAnalysis GDPx has a 12% top score (Opus 5.5 leads). Sections below not fully rewritten; see the 2026-11-09 news report.
@@ -77,12 +79,12 @@ The cost story moved to the closed-frontier tier this cycle: OpenAI's GPT-6 Luna
 
 | Capability | Leader(s) | Challengers | Last Changed |
 |------------|-----------|-------------|---------------|
-| General reasoning | Claude Fable 5.2 (AA v5: 65, buyable) | Gemini 4 Carbon (60, gated), Opus 5.5 (59), GPT-6 Astra (57) | 2026-11-09 — Anthropic back to #1 (digest-sourced figures). |
+| General reasoning | Claude Fable 5.2 (AA v5: 65, buyable) | GPT-6.2 Astra (62), Gemini 4 Neon (61), Carbon (60, gated), Opus 5.5 (59) | 2026-11-09 — Anthropic back to #1; gap to #2 narrowed to 3 pts on 2026-11-17/18 (digest-sourced figures). |
 | Agentic / long-horizon | OpenAI on productization (dots, Agents API, Bedrock Managed Agents); Claude on demonstrated autonomy (26% of Anthropic R&D) | Meta Muse (Mac computer-use), Anthropic | 2026-09-29 — DevDay shipped the persistent-agent category (vendor-reported, no independent evals yet) |
 | Coding | Claude Sonnet 5.5 / Opus 5.5 / Fable 5.1 (vendor-reported) | Meta Muse Wonder Full (vendor claim, Muse Code only), GPT-6.1 Sol (~1/5 Astra price), GPT-6 Sol, Grok 4.7, DeepSeek V4.1 Flash | 2026-10-12 — Meta claims an edge on long-horizon coding; unreplicated |
 | Multimodal | Qwen3.8-Omni-Flash (text/image/audio/video, 1M context) | Grok 4.7 (text+image, new), Meta Muse Realtime Avatar, xAI Grok Voice Think Fast 2.0 | 2026-09-18 — Qwen's omni model is the new open-weight high-water mark |
 | Long context | Qwen3.8-Omni-Flash (1M) / Meta Muse Spark 1.3 (1M, 98.5% retrieval) / Kimi K3 (1M) | Grok 4.7 (500K), Gemini 3.5 Pro (rumored 2M, still unshipped) | 2026-09-18 — new entrant ties existing leaders |
-| Cost-efficiency | OpenAI GPT-6 Luna ($0.10/$0.50 per M) | Claude Opus 5.5 (40% cheaper than Opus 5), DeepSeek V4.1 Flash ($0.15-0.30/M, MIT) | 2026-09-22 — cost story moves to closed frontier for the first time in several cycles |
+| Cost-efficiency | GPT-6.2 Sol ($2/$10; ~15% of Astra-class cost/task per AA) and Gemini 4 Neon ($3/$15; Vals #2 at under half Fable's cost/task); floor: Luna/Haiku 5.5 ($0.10/$0.50) | MAI Code 2 (vendor claim), Opus 5.5, DeepSeek V4.1 Flash | 2026-11-18 — both OpenAI and Google undercut Fable 5.2 on cost per task |
 | Open-weight | Kimi K3.1 Pro (46 on v5, weights out Nov 4-5, 2.8T, 1M ctx); GLM-5.3; Mistral Large 4 (restricted licence) | Inkling 2 Small (Apache 2.0, weights out; AA 31), Ling-3.1-flash, DeepSeek V4.1 Flash (32), ERNIE 5.5 Flash (weights due Nov 25) | 2026-11-13 — Inkling 2 Small weights released; Hy4 weights unconfirmed; Qwen-4-Max preview unconfirmed. |
 
 ## Lab Strategy Watch
@@ -110,14 +112,14 @@ Intensity 0 (quiet) → 5 (on fire).
 
 | Trend                     | 1mo ago | 2wk ago | Last | Now | Direction |
 |---------------------------|---------|---------|------|-----|-----------|
-| Reasoning models          | 4       | 4       | 4    | 4   | → (no new flagship) |
-| Autonomous agents         | 4       | 4       | 4    | 4   | → (METR 2x estimate is evidence, not a new product) |
-| Coding capability         | 5       | 5       | 5    | 5   | → |
-| Multimodal (voice/video)  | 4       | 4       | 4    | 4   | → |
+| Reasoning models          | 4       | 4       | 4    | 5   | ↑ (Fable 5.2, Astra 6.2, Neon; GRH claim unverified) |
+| Autonomous agents         | 4       | 4       | 4    | 5   | ↑ (Astra "High" self-improvement; METR 3.6-mo doubling; mixed reviews) |
+| Coding capability         | 5       | 5       | 5    | 5   | → (MAI Code 2, Neon, Astra converge) |
+| Multimodal (voice/video)  | 4       | 4       | 4    | 4   | → (Genie 4 rollout) |
 | Long context              | 4       | 4       | 4    | 4   | → (1M is table stakes in open-weight) |
-| Cost collapse             | 5       | 5       | 5    | 5   | → (Hy4 $0.42/$1.25, Inkling 2 $0.30/$1.00) |
-| Open-weight catch-up      | 4       | 4       | 4    | 4   | → (K3.1 Pro weights out; claims vendor-reported) |
-| Chinese labs              | 3       | 3       | 3    | 4   | ↑ (K3.1 Pro weights, Hy4, Ling-3.2, GLM-5.5 teased) |
+| Cost collapse             | 5       | 5       | 5    | 5   | → (Sol $2/$10, Neon $3/$15, now competing on cost per task) |
+| Open-weight catch-up      | 4       | 4       | 4    | 4   | → (Hy4 weights out; AA gap to frontier still 30+ pts) |
+| Chinese labs              | 3       | 3       | 3    | 4   | → (Hy4/Hy4 Flash weights; chip export approvals reported) |
 | Gov't/regulatory involvement in releases | 4 | 4 | 4 | 4 | → (GPT-6 Cyber gated; Inkling weights held for safety testing) |
 | Infra/compute consolidation | 4 | 4 | 4 | 4   | → (SemiAnalysis: Texas permit freeze a 2028 risk) |
 | AI-found vulnerabilities (cyber) | 4 | 5 | 5 | 5 | → (948 kernel LPEs, ~$1.3K each) |
@@ -162,6 +164,8 @@ Directions: ↑ rising, → flat, ↓ cooling, ⇑ surging, ↗ emerging
 - **[2026-10-05]** (confidence: med, horizon: 2mo, status: open, NEW) — At least one of Qwen 4, DeepSeek V4.1 Pro, GLM-5.4/5.5 or Kimi K3.x ships by 2026-12-05 (community-rumored for October). Low bar, but it tests whether the rumor mill is reliable.
 
 ## Changelog
+
+- **[2026-11-23]** — Covered 2026-11-16 to 2026-11-23. Read Anthropic's news page and five Latent Space issues (Nov 17–20; Perplexity headline only). New: Anthropic IPO priced/closed, GPT-6.2 Astra/Sol, Gemini 4 Neon, Claude-assisted GRH proof claim (unverified), MAI Code 2, NVIDIA quarter and Huang decision, Hy4/Hy4 Flash/Inkling 2 Mini weights, METR 3.6-month doubling (secondary). Updated: overview note, Who's Ahead (reasoning, cost-efficiency), trend tracker (reasoning and agents to 5). Predictions: "IPO slips or prices below $2T" resolved on timing (slipped to Nov 18) but valuation landed about $2T; the OpenAI model-by-year-end flag is satisfied by GPT-6.2 (Nov 17). No-GPT-6.1-Astra bet still open (6.2 Astra is the successor, so it is arguably wrong; see note). Not done: landscape/lab-strategy rewrite, openai.com and artificialanalysis.ai primaries, EDGAR.
 
 - **[2026-11-16]** — Covered 2026-11-09 to 2026-11-16. Read Anthropic's news page and four Latent Space issues (Nov 9, 11, 13; Nov 14 headline only), plus search checks on the NVIDIA 8-K, the IPO, and OpenAI (nothing found). New: Fable 5.2/Mythos 5.2, IPO roadshow (terms unconfirmed), Huang resignation (8-K), Gemini 4 Hydrogen, Gemini Decision-1, Inkling 2 Small weights, ERNIE 5.5 Flash, HoneyBench and CoT-controllability items. Updated: overview note, Who's Ahead (reasoning, open-weight). Not updated this cycle: trend tracker columns (left as of 11-09 given budget; reasoning/coding/agents readings should tick to 5/5/4 next cycle), landscape and lab-strategy sections (still 09-28 plus deltas; full rewrite overdue). Predictions: Qwen/DeepSeek/GLM/Kimi ship-by-12-05 bet satisfied (Kimi K3.1 Pro, mark resolved); IPO "slips or prices below $2T" strengthened (valuation talk $1–1.75T); "second lab discloses autonomy/guardrail regression" supported by HoneyBench (secondhand). The Fable 5.2 numbers are from the AINews digest, not artificialanalysis.ai or Anthropic's post. No landmark paper.
 
