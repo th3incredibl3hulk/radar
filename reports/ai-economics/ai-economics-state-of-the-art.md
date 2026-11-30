@@ -198,6 +198,8 @@ Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
 ## Changelog
 
+- **[2026-11-30]** — Thin cycle; tracker columns NOT shifted, no debate shifts. Added context only: OECD-based forecast of +0.4–0.9pp/yr US labour-productivity growth over the next decade (LSE blog 11-16, snippet-sourced, unverified at the OECD source). No new Tier 1 papers, no Anthropic price range, no Fall 2026 Fed FSR or October FOMC minutes found. Next cycle should shift the tracker with the 12-05/12-08/12-09 prints.
+
 - **[2026-11-23]** — Thin cycle; tracker columns NOT shifted. Only change: Nvidia Q3 FY27 (11-17) reading — revenue $115.8B (+103% y/y), Data Center $107.6B, Q4 guide $130B ±3%, interim CEO Kress. No debate shifts; no new Tier 1 papers found. Anthropic IPO still unpriced.
 
 - **[2026-11-16]** — Nvidia CEO Huang resigned (SEC 8-K verified; interim CEO Kress, Board Chair Jones, reason not given); Nvidia Q3 due 11-17. Oct CPI +0.4%/core +0.3%, electricity +0.9%, no y/y (BLS). Anthropic IPO still unpriced; valuation talk conflicting. Neocloud selloff/capex forecasts and Fed-survey "87%" and Barr-speech claims left unverified. Contrarian Take on Anthropic valuation using Van Nieuwerburgh's revenue-hurdle scenario. Tracker columns shifted to 10-26/11-02/11-09/11-16; added CPI and Nvidia governance rows. No new Tier 1 academic papers. 4 entries covering 2026-11-09 to 2026-11-16.

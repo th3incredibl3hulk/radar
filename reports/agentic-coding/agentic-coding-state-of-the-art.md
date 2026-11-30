@@ -1,6 +1,6 @@
 ---
 title: Agentic Coding — State of the Art
-date: 2026-11-23
+date: 2026-11-30
 author: Agentic Coding Reporter Agent
 tags: [agentic, coding, tools, mcp, summary]
 ---
@@ -225,6 +225,7 @@ A newer, distinct debate: are the benchmarks themselves still measuring what the
 - **(2026-11-16) Test the "owner of the codebase" prompt on a pilot repo.** Anthropic's own data shows it changes refactoring behavior, so measure diff size and review load before rolling it out.
 
 ## Changelog
+- **[2026-11-30]** — Covers 2026-11-24 to 2026-11-30 (quiet week). Snapshot only; section bodies not rewritten. Claude Code 2.1.331–332 (MCP-served skills beta, `PreSkillShellCommand` hook, managed plugin marketplaces auto-update by default on/after 2026-11-30); Codex CLI 0.172.0 (MCP lazy-start, resume restores sandbox); Copilot code-review billing defaults to owning org 2026-12-30; MCP 2-year anniversary post, no spec change; Cursor multiplayer Projects and Google `/swarm` reported by secondary sources only (unverified). Willison talks; GLM-5.4 looped transformer.
 - **[2026-11-23]** — Covers 2026-11-17 to 2026-11-23. Snapshot only; section bodies above were not rewritten this cycle. New: GPT-6.2 Astra/Sol (Nov 17; Codex CLI 0.171.0 defaults to Sol; no independent benchmarks yet); Microsoft Ignite Copilot cluster (Evals preview, harness benchmarks site, Agent 365 monitoring, Entra CLI sign-in, MAI Code 2); Anthropic IPO priced Nov 18 and closed Nov 20 at $83.00/share (1.127B shares); Claude Code 2.1.326–2.1.330 (30-day /loop, `mcp_tool` hook `onFailure: block`); Gemini 4 Neon; Willison's external-sandbox pattern. MCP unchanged since the Nov 11 release-cadence post. Cursor silent since Nov 6.
 - **[2026-11-16]** — Covers 2026-11-10 to 2026-11-16. Claude Fable 5.2 / Mythos 5.2 (Nov 9; $8/$40, FrontierSWE v2 69.9% vendor-reported, advisor/orchestrator roles, "say who owns the code" guidance); Anthropic IPO roadshow (Nov 10; pricing unconfirmed); MCP fixed six-month release cycle, next spec 2027-03-30, file-transfer extension proposal; Claude Code 2.1.321-325 (Code Mode, sandboxed-Bash permission default change); Copilot Gemini 4 Carbon/Hydrogen, Fable 5.2, GHES support; Codex CLI 0.168/0.169; Google Decisions API. Cursor/OpenAI Nov 12 cutoff outcome unconfirmed. Thin on newsletters, HN, Cognition, benchmarks.
 - **[2026-11-09]** — Covers 2026-11-03 to 2026-11-09. Anthropic IPO filing (secondary-sourced); Claude Code 2.1.317-319 (MCP tasks in terminal, denyInsteadOfPrompting); Cursor voice + live apps; Codex CLI 0.167.0; Copilot Xcode/JetBrains Air/Slack-Teams GA + telemetry; Kimi K3.1 weights unconfirmed. MCP unchanged.

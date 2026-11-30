@@ -5,6 +5,9 @@ metadata:
   type: reference
 ---
 
+## Update 2026-11-30
+- Standard-mode searches again returned 2025 material. The extended-mode "AI economy news this week jobs productivity economists <month year>" query surfaced the only in-window items (LSE, CFR, Irish Times), but some claims it summarised could not be confirmed by follow-up searches, so verify before citing. No WebFetch tool this run.
+
 ## Update 2026-11-16
 - Verifying an aggregator's extraordinary claim via SEC EDGAR (WebSearch "<company> 8-K <event> <date>" then WebFetch the sec.gov URL) worked: the Huang resignation looked implausible but was real. Standard search alone said "no reports", so don't dismiss aggregator claims; check the filing. BLS CPI archive URL pattern cpi_MMDDYYYY.htm works. Newsletters (Neuron, Neo Reports) are good discovery but carry unverified claims (Barr speech, Fed 87%). /tmp writes are blocked in this sandbox; scratch scripts must go in the repo and rm needs approval.
 

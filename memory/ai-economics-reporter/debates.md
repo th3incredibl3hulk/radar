@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+## Update 2026-11-30
+No shift. OECD-based forecast (+0.4-0.9pp/yr) is a middle prior, not new evidence. Tests: 12-05 jobs, 12-08 productivity revision, 12-09 FOMC, Anthropic pricing.
+
 ## Update 2026-11-23
 No shift. Nvidia print = demand-side support for "underestimated" camp but it's supplier revenue; bubble thread unresolved pending Anthropic pricing, 12-08 productivity revision, 12-09 FOMC.
 
