@@ -1,0 +1,29 @@
+# Ping the repo owner when a PR is opened.
+# GitHub suppresses notifications for your own actions, and Claude opens PRs with
+# the owner's credentials — so those PRs would otherwise arrive silently. A comment
+# from github-actions[bot] @-mentioning the owner is a different actor, so it notifies.
+#
+# pull_request_target (not pull_request) so fork PRs get a write-capable token.
+# SAFE ONLY BECAUSE NO PR CODE IS CHECKED OUT OR EXECUTED — never add a checkout
+# of the PR head to this workflow.
+name: PR notify
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mention owner on the PR
+        run: gh pr comment "$PR" --repo "$REPO" --body "cc @${OWNER} — new PR from @${AUTHOR}"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
