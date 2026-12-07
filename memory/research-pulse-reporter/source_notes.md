@@ -53,6 +53,11 @@ metadata:
 - Extended WebSearch surfaced leads but several were wrong or misdated (Pachocki "Nov 22" was really Sept 6; "GPT-6.2" uncorroborated). Single-source aggregator/crypto-news items: verify with a second search before reporting.
 - Cost: ~13 searches ≈ $0.35.
 
+## 2026-12-07 cycle notes
+
+- Again no WebFetch (WebSearch only). Extended search for "NeurIPS 2026 outstanding paper best paper" and "Anthropic ... interpretability OR alignment" surfaced the only leads; standard searches for generic lab/month returned stale 2025 items. Specific-title searches of leads often return nothing, so verification needs fetch.
+- Cost: ~11 searches ≈ $0.28.
+
 ## Gotchas
 
 - OpenAI's openai.com/index/ pages still 403 the article-summarizer's fetch tool (unconfirmed this cycle, not retested, but assume still true). Rely on WebSearch snippets, or third-party technical coverage (e.g. Simon Willison's blog reliably summarizes OpenAI research posts in detail and is fetchable).

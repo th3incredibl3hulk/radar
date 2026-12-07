@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+## Update 2026-12-07
+No shift. Nov payrolls -6K + Goldman 208K-vs-319K: AI's labor footprint is infrastructure hiring, not mass displacement (slow view holds). Sargent skeptic, Zandi optimist, FT survey ~1.5%/yr. Tests: 12-08 productivity revision, 12-09 FOMC.
+
 ## Update 2026-11-30
 No shift. OECD-based forecast (+0.4-0.9pp/yr) is a middle prior, not new evidence. Tests: 12-05 jobs, 12-08 productivity revision, 12-09 FOMC, Anthropic pricing.
 

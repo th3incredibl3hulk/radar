@@ -5,6 +5,9 @@ metadata:
   type: reference
 ---
 
+## Update 2026-12-07
+- Extended "AI economy news this week jobs productivity economists <month year>" again the only productive discovery path; a second extended query on the specific story (jobs report + data center) surfaced the BLS Nov figures. Standard searches returned 2025 material. Fortune/Goldman AI Adoption Tracker is a recurring Tier 2 item. No WebFetch this run.
+
 ## Update 2026-11-30
 - Standard-mode searches again returned 2025 material. The extended-mode "AI economy news this week jobs productivity economists <month year>" query surfaced the only in-window items (LSE, CFR, Irish Times), but some claims it summarised could not be confirmed by follow-up searches, so verify before citing. No WebFetch tool this run.
 

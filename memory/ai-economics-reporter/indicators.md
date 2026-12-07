@@ -5,7 +5,9 @@ metadata:
   type: project
 ---
 
-2026-11-23 readings (newest): Nvidia Q3 FY27 rev $115.8B, Q4 guide $130B; all else unchanged from 11-16.
+2026-12-07 readings (newest): Nov payrolls -6K, UR 4.0%; Goldman ~208K cumulative AI-attributed layoffs; rest unchanged. SOTA table columns now 11-09/11-16/11-23-30/12-07.
+
+2026-11-23 readings: Nvidia Q3 FY27 rev $115.8B, Q4 guide $130B; all else unchanged from 11-16.
 
 2026-11-16 readings: Oct CPI +0.4% m/m, core +0.3%, no y/y; Nvidia CEO exit 11-12; Anthropic IPO unpriced ($1.5-2T talk); everything else unchanged. SOTA table columns now 10-26/11-02/11-09/11-16; CPI and Nvidia governance rows added.
 
