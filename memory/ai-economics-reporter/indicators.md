@@ -5,7 +5,9 @@ metadata:
   type: project
 ---
 
-2026-12-07 readings (newest): Nov payrolls -6K, UR 4.0%; Goldman ~208K cumulative AI-attributed layoffs; rest unchanged. SOTA table columns now 11-09/11-16/11-23-30/12-07.
+2026-12-14 readings (newest): Q3 prod +4.9% (y/y 2.4%, labor share 52.7%); Fed 4.00-4.25%; Challenger Nov AI 20,992, YTD 142,393; Anthropic IPO $83, ANT ~$121.64 (12-11); OECD +0.2-0.6pp MFP. SOTA table columns now 11-16/11-23-30/12-07/12-14.
+
+2026-12-07 readings: Nov payrolls -6K, UR 4.0%; Goldman ~208K cumulative AI-attributed layoffs; rest unchanged. SOTA table columns now 11-09/11-16/11-23-30/12-07.
 
 2026-11-23 readings: Nvidia Q3 FY27 rev $115.8B, Q4 guide $130B; all else unchanged from 11-16.
 

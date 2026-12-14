@@ -5,6 +5,9 @@ metadata:
   type: reference
 ---
 
+## Update 2026-12-14
+- Extended query "AI economy news this week jobs productivity economists <month year>" plus event-specific queries (BLS revised productivity, FOMC date, Challenger month) all worked; WebFetch on bls.gov/news.release/prod2.nr0.htm works. LESSON: recall on big events (Anthropic IPO) failed for 3 cycles; each cycle run a direct "<company> IPO priced" query when a PENDING item is a major event.
+
 ## Update 2026-12-07
 - Extended "AI economy news this week jobs productivity economists <month year>" again the only productive discovery path; a second extended query on the specific story (jobs report + data center) surfaced the BLS Nov figures. Standard searches returned 2025 material. Fortune/Goldman AI Adoption Tracker is a recurring Tier 2 item. No WebFetch this run.
 
