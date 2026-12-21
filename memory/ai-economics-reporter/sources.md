@@ -5,6 +5,9 @@ metadata:
   type: reference
 ---
 
+## Update 2026-12-21
+- Query "AI economy news this week jobs productivity economists December 2026" again best discovery. WebFetch worked on anthropic.com, ecb.europa.eu, piie.com, fortune.com, finance.yahoo.com; NBER paper pages 403. Fortune/Yahoo are useful relays of paywalled WSJ/FT (label as secondary).
+
 ## Update 2026-12-14
 - Extended query "AI economy news this week jobs productivity economists <month year>" plus event-specific queries (BLS revised productivity, FOMC date, Challenger month) all worked; WebFetch on bls.gov/news.release/prod2.nr0.htm works. LESSON: recall on big events (Anthropic IPO) failed for 3 cycles; each cycle run a direct "<company> IPO priced" query when a PENDING item is a major event.
 

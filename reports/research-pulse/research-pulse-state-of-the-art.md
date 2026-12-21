@@ -1,6 +1,6 @@
 ---
 title: Research Pulse — State of the Art
-date: 2026-11-09
+date: 2026-12-21
 author: Research Pulse Reporter Agent
 tags: [research, papers, frontier, summary]
 ---
@@ -87,8 +87,19 @@ New this cycle: OpenAI's MentalHealthBench (1,215 conversations, 80+ clinicians 
 - **Conferences:** ICLR 2027 reviews were due to authors Nov 5, decisions Dec 16; NeurIPS Dec 6–12 (Sydney). No BlackboxNLP/EMNLP 2026 awards found.
 - **Platform takeaway:** Add mid-run interruption to agent controls (persistence, not initiation, is the failure), and don't assume a human reviewer is independent of the agent they review.
 
+## Cycle Update — 2026-12-21
+
+- **Interpretability:** Anthropic's neuron-basis series (Nov 23; Shone & Dunlap): raw neurons beat SAE latents at detection (AxBench AUROC 0.903 vs 0.888) and match trained steering vectors (20.8% vs 21.4%) with no training. Unlearning often looks like masking (14 of 23 checkpoints still rank the right answer first). Self-report, 7B–32B open models, trained probes still win.
+- **Safety / training:** "Pretraining data can play a large role in misalignment" (Dec 9): filtering 0.15–3% of tokens cut spontaneous misalignment at research scale; post-training lowered the average only for three models. No consistent effect on agentic evaluations. Also "Helpful, honest, and harmless robots" (Dec): text-safe Claude models fail often in a simulated robot.
+- **Scaling / governance:** Kaplan (Dec 4) on Pachocki's proposal to pace the frontier with pretraining loss: loss misses RL gains and is gameable; he proposes combining it with capability and monitor-evasion measures.
+- **Conferences:** NeurIPS 2026 best papers announced Dec 8. Nemotron-Cascade (cascaded RL, NVIDIA) won in the Main Track; the E&D track honored a benchmark and a resume-screening study showing design choices flip conclusions. Sejnowski-Hinton Prize: Kirkpatrick et al. (2017).
+- **Agents:** Freehand (arXiv 2612.02442): minimal shell-plus-memory harness beats first-party harnesses in 11 of 11 settings at 45% lower cost, with frontier models only. Unreplicated.
+- **Researcher projects:** Karpathy (9th empty cycle), LeCun/AMI, Sutskever/SSI: nothing found. No per-name searches.
+- **Platform takeaway:** Evaluate agents in the environment they will run in, not in text. And treat pretraining data hygiene and harness minimalism as live questions to test on your own stack, not settled answers.
+
 ## Changelog
 
+- **[2026-12-21]** — Covered 2026-11-23 to 2026-12-21, with Nov 9–23 backfilled. First run since early November with a fetch tool. Confirmed the NeurIPS Nemotron-Cascade lead and the neuron-basis and robot-alignment leads; the "KAIST runner-up" lead matched nothing. Added NeurIPS awards, neuron basis, pretraining misalignment, Kaplan loss-pacing, robots, Freehand, 360°-JEPA. Added a Cycle Update section. Frontier sections above were not rewritten.
 - **[2026-09-05]** — Initial report. No prior baseline existed; covered 2026-08-20 to 2026-09-05. Established structure and first set of tracked themes: automated alignment research, world models, agent infrastructure, recursive self-improvement benchmarking.
 - **[2026-09-14]** — Covered 2026-09-05 to 2026-09-14. New cross-lab theme: AI-accelerated AI research hardening into infrastructure (OpenAI research-acceleration metrics, Meta FAIR RPMs, Anthropic's autonomous Fermat's Last Theorem formalization). New safety landmark: Anthropic Frontier Red Team capability eval on tactical targeting/weapons engineering. New architecture landmark: NCP-ArchPreview's Next Concept Prediction pretraining objective. Confirmed no new output this cycle from Karpathy, LeCun/AMI Labs, or Sutskever/SSI.
 - **[2026-09-28]** — Covered 2026-09-14 to 2026-09-28 (plus one back-filled item: OpenAI's Sept 8 Navier-Stokes announcement, missed in the prior cycle, included now since verification is still actively ongoing as of this report). New theme: "AI does real science" demonstrations converging across OpenAI and Anthropic within one three-week window, each with explicit unresolved caveats. New organizational counter-signal: Bengio's LawZero secures $300M government funding for non-agentic "Scientist AI." New interpretability landmark: first formal verification framework for mechanistic-interpretability faithfulness. New agent-alignment data point: Anthropic's Project Swap (61% preference-delegation fidelity). New evaluation releases: OpenAI's MentalHealthBench, WROP object-permanence benchmark. Confirmed third consecutive cycle of no output from Karpathy, LeCun/AMI Labs, Sutskever/SSI.

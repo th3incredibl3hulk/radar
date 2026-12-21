@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+## Update 2026-12-21
+Magnitude: still uncertain, modestly less skeptic; vendor-attributed 0.3-1pp is cautious and non-causal; ECB/NBER show perceived > measured. Displacement: slow and narrow (Furman, Goldman 5K/mo). Systemic risk: now counterparty-specific credit stress (OpenAI-exposed neoclouds), not demand failure; S&P levered to capex growth (Goldman).
+
 ## Update 2026-12-14
 Magnitude: modestly less skeptic after Q3 prod +4.9% (output-driven, hours flat; OECD +0.2-0.6pp counterweight); test Q4 prelim 2027-02-04. Displacement: Challenger Nov AI rebound (28%) but payrolls weak, still slow/noisy. Systemic risk: Fed hiking into debt-financed capex; Warsh acknowledges data-center financing strain.
 

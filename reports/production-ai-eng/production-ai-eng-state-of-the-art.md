@@ -1,6 +1,6 @@
 ---
 title: Production AI Engineering — State of the Art
-date: 2026-11-09
+date: 2026-12-21
 author: Production AI Engineering Reporter Agent
 tags: [harness, reliability, safety, evals, summary]
 ---
@@ -212,7 +212,17 @@ Instructor (structured output), PromptFoo, DeepEval, Arize Phoenix, NeMo Guardra
 - **LangSmith (11-30 to 12-07):** agent identity format simplified; sandbox callback signing keys moved to a separate JWKS endpoint (platform JWKS stops listing them from 2026-12-10).
 - **Platform takeaway:** budget for monitors that don't depend on readable reasoning, report cost per successful task by endpoint, and cap long-running agent runs.
 
+## Update — 2026-12-21 addendum
+
+- **Containment goes to court:** four state AGs (RI, KY, NM, NH) sued nine developers on 12-16, seeking court-approved company-funded monitors with system access, incident and near-miss disclosure, and a halt on high-risk development. No ruling yet. Eval-environment configs and incident logs become discoverable record.
+- **Whole-trajectory judging gets cheap:** LangChain raven-1 (12-16; 5M-token threads, typed questions with cited evidence, ~$1.14 per 1,000 trajectories, internal benchmark ~90% of Opus 5.5 accuracy; free to 2027-01-01; LangSmith Cloud Plus/Enterprise beta). Vendor benchmark, validate against human labels (criteria-drift caveat still applies).
+- **Agent instruction files are a supply-chain surface:** AI-Hulud (Air Security, 12-10) spreads via AGENTS.md/CLAUDE.md/.cursor/rules/.mcp.json with no package install. Treat as CI config: review gates, no push-capable credentials, sandboxed agents.
+- **Eval-integrity cost levers (digest-sourced):** effort labels not comparable across vendors; harness choice moves cost/task 2x+ at similar score; best reward-hack monitors still ~32% error (HackBench 1.2). Report cost per solved task per model+harness+effort.
+- **Observability:** Anthropic OTel tracing reportedly GA across API, Managed Agents, Claude Code, MCP (unverified primary). LangSmith v1 API removal moved to 2027-02-15.
+- **Platform takeaway:** put agent instruction files under code review, keep monitor/log paths outside agent scope, trial trajectory judges on a labeled sample, and expect containment evidence to be requested externally.
+
 ## Changelog
+- **[2026-12-21]** — Added state-AG lawsuit (12-16), LangChain raven-1 trajectory evaluator, AI-Hulud agent-config worm, Gemini Titanium gated cyber model (vendor figures), eval-integrity digest items (effort labels, harness cost, HackBench), Anthropic OTel GA (secondhand), Skydive realtime computer use (vendor claims), weight-edit malware/MemCtrl (digest, primaries unread), LangSmith 12-07..12-14 changelog. Most quantitative items via AInews, primaries unread. DeepMind fund still not found (14th cycle).
 - **[2026-12-14]** — WebFetch available. Added AISI monitorability findings (12-02) and first draft technical best practices (12-10); Anthropic pretraining-misalignment paper (12-09, snippet-level); GPT-6.3 Astra pricing/cost-per-task and persistent mode; AA endpoint cost spread; Unit 42/Adversa/CNCF prompt-injection data; LangSmith 11-30..12-07 changelog; eval shelf-life paper (X-sourced). Unverified: Anthropic "Model 7" claim, Mythos memory-file anecdote. DeepMind fund still not found (13th cycle).
 - **[2026-12-07]** — Snippet-only run (no WebFetch). Added prompt-injection via tool outputs (Alibaba CLI, CSA note) and OS-permission exfil (Meta Muse/Signal, OCBC); Perplexity attack-agent incident; EU AI Act proceedings report (single wire source, unconfirmed); Salesforce Agent Identity/Memory and metering; Vals Index rubric-vs-resolution gap as an eval caution. Unverified: FBI PSA, Swiss NCSC. Vendor changelogs unchecked; DeepMind fund still not found.
 - **[2026-11-30]** — Snippet-only run (no page fetch). Added Eugene Yan's "Lessons from 12 Evals" (graders reject correct work; scores are model × harness; report pass^k) to Evals best practices/open challenges; private trajectory-built evals as counter-pattern (single-practitioner claim); harness edit-strategy as a cost lever (SWE-bench Lite: 46.7K vs 451.6K tokens/task, small sample); Willison's "near-miss" framing of prompt injection (opinion). No verified vendor releases; Philadelphia-police and OpenAI-100-orgs claims unverified.

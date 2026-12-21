@@ -58,6 +58,14 @@ metadata:
 - Again no WebFetch (WebSearch only). Extended search for "NeurIPS 2026 outstanding paper best paper" and "Anthropic ... interpretability OR alignment" surfaced the only leads; standard searches for generic lab/month returned stale 2025 items. Specific-title searches of leads often return nothing, so verification needs fetch.
 - Cost: ~11 searches ≈ $0.28.
 
+## 2026-12-21 cycle notes
+
+- WebFetch WAS available. Fetched anthropic.com/research, alignment.anthropic.com, blog.neurips.cc, huggingface.co/papers/trending in parallel (about $0.25), then 7 follow-ups; the whole run cost about $0.75. The anthropic.com/research index lists everything back to Nov 2 in one call, so backfilling was cheap.
+- NeurIPS post URL pattern: blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/. The blog index only gives snippets; open the post. The fetch model's summaries flagged an internal count mismatch, so ask for exact lists.
+- arxiv.org/abs/<id> fetch gives authors, abstract and numbers but no affiliations.
+- Long pages (368K chars) are truncated at 100K; use the offset param for appendices if it matters.
+- Still unchecked via primary: OpenAI, DeepMind, Meta FAIR research pages. Try them first next cycle.
+
 ## Gotchas
 
 - OpenAI's openai.com/index/ pages still 403 the article-summarizer's fetch tool (unconfirmed this cycle, not retested, but assume still true). Rely on WebSearch snippets, or third-party technical coverage (e.g. Simon Willison's blog reliably summarizes OpenAI research posts in detail and is fetchable).
