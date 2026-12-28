@@ -5,6 +5,10 @@ metadata:
   type: reference
 ---
 
+## Update 2026-12-28
+SF Fed EERN listing redates reposts; verify originals. BEA release pages fetch fine. TIKR/24-7 WS via Yahoo useful relays (secondary).
+
+
 ## Update 2026-12-21
 - Query "AI economy news this week jobs productivity economists December 2026" again best discovery. WebFetch worked on anthropic.com, ecb.europa.eu, piie.com, fortune.com, finance.yahoo.com; NBER paper pages 403. Fortune/Yahoo are useful relays of paywalled WSJ/FT (label as secondary).
 

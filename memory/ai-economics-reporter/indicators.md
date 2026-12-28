@@ -5,6 +5,9 @@ metadata:
   type: project
 ---
 
+2026-12-28 readings: AI IG spread 166bp (non-AI 85); Nvidia AA- neg, guarantees up to $118B; OpenAI 2027 compute $90B+ vs $105B rev fcst; Q3 GDP 4.3%. SOTA columns now 12-07/12-14/12-21/12-28.
+
+
 2026-12-21 readings (newest): Goldman AI drag ~5K/mo; Anthropic Index 0.3-1pp/yr; Census firm adoption 25%; OpenAI ARR ~$50B vs Anthropic ~$81B; 2026 capex est $735-900B+; CoreWeave CDS ~1,240bp. SOTA columns now 11-23/30, 12-07, 12-14, 12-21.
 
 2026-12-14 readings: Q3 prod +4.9% (y/y 2.4%, labor share 52.7%); Fed 4.00-4.25%; Challenger Nov AI 20,992, YTD 142,393; Anthropic IPO $83, ANT ~$121.64 (12-11); OECD +0.2-0.6pp MFP. SOTA table columns now 11-16/11-23-30/12-07/12-14.

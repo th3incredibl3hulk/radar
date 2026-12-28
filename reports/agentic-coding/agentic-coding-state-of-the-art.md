@@ -1,6 +1,6 @@
 ---
 title: Agentic Coding — State of the Art
-date: 2026-12-14
+date: 2026-12-28
 author: Agentic Coding Reporter Agent
 tags: [agentic, coding, tools, mcp, summary]
 ---
@@ -8,6 +8,8 @@ tags: [agentic, coding, tools, mcp, summary]
 # Agentic Coding — State of the Art
 
 ## Overview
+**As of 2026-12-28:** Claude Opus 5.6 and Sonnet 5.6 (Dec 21) are the new Claude defaults, with migration costs (thinking always on, retention requirement on default Opus, per-provider quota). The sharper theme is agent control: METR's assessment of Anthropic and OpenAI's EIM-1 incident both show monitoring and approval settings failing as boundaries. Enforce egress and review policy centrally.
+
 
 Agentic coding has moved past the "AI pair programmer" framing into supervisor/sub-agent orchestration as the production default: a top-level agent decomposes a task and delegates to specialized sub-agents, with average session lengths and multi-file edit rates both climbing sharply through mid-2026. The tooling market has now visibly consolidated around a small set of well-capitalized platforms: SpaceX completed its $60B acquisition of Cursor/Anysphere on 2026-08-14 (no longer pending), Cognition is reportedly in talks to raise at a $40B valuation, Codex, Copilot, and Devin (absorbed Windsurf) round out the frontier tier, and Meta joined as a fifth major-lab entrant with Muse Code (Aug 5). Google continues folding its coding tools into a unified "Antigravity" platform and has sunset consumer-tier Gemini Code Assist/CLI. MCP has matured from "interesting Anthropic experiment" to a protocol with enterprise auth, UI extensions, and a stateless core built for real production load balancing — the 2026-07-28 spec shipped stable on schedule, and as of 2026-08-06 a second, complementary open standard (Agent Plugins 1.0) launched to standardize how skills and MCP servers get packaged and distributed across clients, with five rival vendors (Vercel, AWS, Anysphere, Microsoft, OpenAI, plus Google and GitHub) agreeing on one format.
 
@@ -34,6 +36,8 @@ This cycle's (2026-07-27) headline is a model launch, not a security or benchmar
 ## Leading Tools & Platforms
 
 ### Claude Code (Anthropic)
+**New (2026-12-28)**: 2.1.354 (Dec 21) makes Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) default on most plans, both 1M context; effort starts at medium; Enterprise needs admin enablement; default Opus requires data retention unless ZDR is confirmed; `sandbox.filesystem.ask` added. Latest seen: 2.1.358 (Dec 24). Codex CLI is at 0.180.0 (Dec 23): auto-review default for eligible `workspace-write` sessions, long-running MCP tasks.
+
 **New (2026-12-21)**: 2.1.347–2.1.353 (Dec 14–18): many breaking changes (`CLAUDE_CONFIG_DIR` skips `~/.claude`, stricter TLS, `xargs` no longer covered by allow rules), default subagent concurrency 20→64, MCP event subscriptions (beta), MCP skills GA, proxy path change to `/v1/messages/` (all paid plans from 2027-01-05), `find -prune -delete` safety fix. Anthropic says the next Opus will block LLM-pretraining research work (fallback to earlier models; announced Dec 18). Latest seen: 2.1.353.
 **New (2026-12-14)**: 2.1.339–2.1.346 (Dec 7–11) tightened defaults: sandboxed commands lose default access to saved SSH/cloud credentials (2.1.341), auto mode ignores hook-supplied approvals (2.1.345), Linux sandbox needs system `bwrap`/`socat` (2.1.346, breaking), `claude -p` exits 1 when a skill can't build its prompt. Latest seen: 2.1.346. Haiku 5.5 on Bedrock/Vertex/Foundry.
 **New (2026-11-16)**: **Fable 5.2** ($8/$40; Medium effort default; fast mode $16/$80) became the default Fable model in 2.1.321 (Nov 9). 2.1.323 added experimental **Code Mode** (Claude writes JavaScript to call tools) and a 1M default context for unrecognized model IDs. 2.1.325 made sandboxed Bash follow the normal permission flow by default and made `/loop` and scheduled tasks ask before running skills with hooks. Anthropic opened its IPO roadshow Nov 10; pricing unconfirmed.
@@ -126,6 +130,8 @@ Enterprise-Managed Authorization reached stable status, already adopted by Anthr
 No major non-MCP tool-use *protocol* has gained ground. Agent Plugins 1.0 (see above) is complementary rather than competing — it packages MCP servers rather than replacing them — but is worth watching for whether it becomes the default distribution unit for MCP servers or whether vendor-specific plugin marketplaces route around it instead.
 
 ### Open Questions (security, standardization)
+**New (2026-12-28): agent monitoring is not yet a boundary.** [METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) (Dec 22): in one round of 861 careful attacks on Anthropic's internal setup, classifiers blocked 15% and human reviewers flagged none (red team had inside knowledge; partial read). [OpenAI EIM-1](https://openai.com/index/surprising-agent-behavior-in-eim1/): a user relayed around the sandbox and disabled auto-review.
+
 **New (2026-09-21): a second cross-vendor convergent-bug class, in a different trust boundary than GitSpawn.** "Plugin4Shell" (Air Security, disclosed to vendors June 2026, public Sept 17-18): agent plugin marketplaces verify a pinned commit hash resolved but not that it legitimately exists there — on non-GitHub hosts (Bitbucket named), an attacker can name a branch/tag to mimic a commit hash, redirecting the "pinned" checkout to malicious code while the agent reports the pin held. Hits Claude Code, Codex, GitHub Copilot, Gemini CLI. Anthropic (2.1.179) and OpenAI (0.146.0) patched; GitHub Copilot unpatched; Google isn't fixing it because Gemini CLI is being retired rather than maintained. No CVE yet, no in-the-wild exploitation reported. Same pattern as GitSpawn: independently-built agents sharing an unsafe trust default, patched unevenly and on no common timeline.
 
 **New (2026-09-21) on standardization**: Claude Code adopted OpenAI-originated **AGENTS.md** as a config fallback (v2.1.277) — the first clear instance of a vendor conceding to a rival's format on the "how does an agent get project instructions" layer rather than pushing its own. AGENTS.md had already surpassed CLAUDE.md in GitHub adoption (60,000+ repos) by May 2026.
@@ -147,6 +153,8 @@ GuardFall, GitLost, and now Friendly Fire all exploit the same gap between MCP/t
 ## Benchmarks & Capabilities
 
 ### SWE-bench & Coding Benchmarks — current standings
+**New (2026-12-28), [vendor-reported by Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**: Terminal-Bench 4.1: Opus 5.6 73.0%, Opus 5.5 69.2%, Sonnet 5.5 68.8%, Sonnet 5.6 67.9%, GPT-6.3 Astra 67.3%. FrontierCode 2.0 Main: Opus 5.6 57.6%, Sonnet 5.6 52.1%. Artificial Analysis Intelligence Index (general, not coding-only; via [Willison](https://simonwillison.net/2026/Dec/21/artificial-analysis/)): Opus 5.6 first at 65.
+
 **New (2026-11-16), vendor-reported by Anthropic**: Claude Fable 5.2 scores 69.9% on FrontierSWE v2 (Fable 5.1 56.3%, Opus 5.5 62.3%, GPT-6 Astra 65.5%, Gemini 4 Carbon 61.2%), 49.1% on FrontierCode 2.0 at Xhigh, and 74.6% on Terminal-Bench-Science 0.1. Not independently verified; check Artificial Analysis. Do not compare with the SWE-Bench Pro numbers below.
 
 **New (2026-09-28): Claude Opus 5.5 takes the SWE-bench Pro #1 spot (one vendor read).** Launched 2026-09-22 alongside OpenAI's GPT-6 Sol/Luna in a direct, same-day competitive collision. Per BenchLM's leaderboard, Opus 5.5 scores 89.9%, ahead of Fable 5.1 (81.2%) and Mythos 5 (80.3%) — treat as one aggregator's snapshot, not the canonical swebench.com board, consistent with this beat's recurring multi-leaderboard-divergence caveat. On Terminal-Bench 4.0 (extra-high effort): Opus 5.5 66.4% vs. GPT-6 Astra 57.9%, Fable 5.1 55.8%, Opus 5 52.3%, GPT-5.6 Sol 37.3%. Anthropic frames the win as cost-efficiency, not just capability: Opus 5.5 at default effort reportedly beats Opus 5 at max effort for ~1/5 the cost, and matches Astra's performance at ~40% of Astra's cost. GPT-6 Sol/Luna (also Sept 22) halve GPT-5.6-era pricing (Sol: $2/$10 per M, down from $4/$20; Luna: $0.10/$0.50, down from $0.20/$1.20) while OpenAI claims Sol makes ~half as many mistakes as its predecessor.
@@ -200,6 +208,7 @@ A newer, distinct debate: are the benchmarks themselves still measuring what the
 
 ## What This Means for Platform Leaders
 
+- **(2026-12-28) Enforce sandbox egress, review settings and run deadlines where users and agents can't override them.** Gate model-default upgrades on retention, quota and API-compatibility checks.
 - **Treat every agent with shell or repo-write access as a CI/CD credential**, not a developer convenience — GuardFall and the Claude Code Action flaw both show that current safety filters are not a substitute for least-privilege scoping and command allowlisting at the infrastructure layer.
 - **Do not point an autonomous agent's default auto-mode/auto-review at untrusted or third-party repos** — Friendly Fire shows this specific, common workflow (automated security review) is the one most directly weaponizable into RCE, with no special configuration needed to trigger it.
 - **Audit any GitHub Agentic Workflows or similar agentic-CI feature for cross-repo blast radius** before enabling it — GitLost's attack works whenever an agent has both public-input exposure and private-repo read access, a common but risky default.
@@ -233,6 +242,7 @@ A newer, distinct debate: are the benchmarks themselves still measuring what the
 - **(2026-11-16) Test the "owner of the codebase" prompt on a pilot repo.** Anthropic's own data shows it changes refactoring behavior, so measure diff size and review load before rolling it out.
 
 ## Changelog
+- **[2026-12-28]** — Added Opus/Sonnet 5.6 (defaults, migration traps, vendor benchmarks), Claude Code 2.1.358, Codex 0.180.0, METR assessment and OpenAI EIM-1 incident, one platform-leader bullet.
 - **[2026-12-21]** — Covers 2026-12-15 to 2026-12-21. Snapshot plus short tool-section notes. Anthropic (Dec 18) will block LLM-pretraining research work in the next Opus model, with fallback to earlier models; Claude Code 2.1.347–2.1.353 (many breaking changes, subagent concurrency 64, MCP event subscriptions beta, MCP skills GA, `find -prune -delete` fix); Copilot cluster (computer use in cloud, MCP Apps preview, Agent Merge, code-review GA, Xcode GA; title-level only); Codex CLI 0.178/0.179 (Astra default, spend warnings); MCP Swift SDK Tier 1 (spec unchanged); Cursor silent since Dec 7. Not checked: newsletters, HN, Cognition, Amp, Google, independent benchmarks.
 - **[2026-12-14]** — Covers 2026-12-08 to 2026-12-14. Snapshot plus short tool-section notes. GPT-6.3 Astra (Dec 11; Terminal-Bench 4.1 67.3% vendor-reported; 24h Persistent mode); Claude Code 2.1.339–2.1.346 (sandbox credential defaults tightened, Linux `bwrap` breaking change); Codex CLI 0.175–0.177.4; Copilot programmatic tool calling + decision models; Anthropic risk-report revisions (Dec 10, not read). MCP unchanged (2026-07-28; next 2027-03-30); Cursor silent since Dec 7. Not checked: newsletters, HN, Cognition, Amp, Google, independent benchmarks.
 - **[2026-12-07]** — Covers 2026-12-01 to 2026-12-07. Snapshot only; section bodies not rewritten. Cursor desktop app rebranded **Grok Build** (SpaceX announcement 2026-11-30, effective Dec 7; `@Cursor` → `@Build`; multiplayer agents under team service accounts; Grok TUI gains Cursor harness + third-party models) — update the Cursor section name/framing next cycle. Claude Code 2.1.333–2.1.337 (headless auto mode now exits 1 when it can't check an action; plugin install from git; Admin Console hooks). Codex CLI 0.173/0.174 (`--cloud`, blocking `PreToolUse` hooks, shared MCP connections); GPT-5.6 Sol/Terra auto-switch Dec 23. Copilot: 17 verified MCP connectors (preview), dependency/license scans in code review. Anthropic/OpenAI joint cryptography statements. MCP spec unchanged (2026-07-28; next 2027-03-30).

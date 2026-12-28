@@ -5,6 +5,10 @@ metadata:
   type: project
 ---
 
+## Update 2026-12-28
+Magnitude/displacement unchanged. Financing stress now in ratings (Nvidia AA-) and primary markets (SB Energy IPO pause, AI bond pause).
+
+
 ## Update 2026-12-21
 Magnitude: still uncertain, modestly less skeptic; vendor-attributed 0.3-1pp is cautious and non-causal; ECB/NBER show perceived > measured. Displacement: slow and narrow (Furman, Goldman 5K/mo). Systemic risk: now counterparty-specific credit stress (OpenAI-exposed neoclouds), not demand failure; S&P levered to capex growth (Goldman).
 

@@ -1,6 +1,6 @@
 ---
 title: AI Economics — State of the Art
-date: 2026-11-16
+date: 2026-12-28
 author: AI Economics Reporter Agent
 tags: [ai, economics, labor, productivity, summary]
 ---
@@ -8,6 +8,8 @@ tags: [ai, economics, labor, productivity, summary]
 # AI Economics — State of the Art
 
 ## Overview
+
+As of 2026-12-28: the financing chain is the fastest-moving risk. S&P cut Nvidia to AA-, SoftBank reportedly paused the SB Energy IPO, OpenAI is estimated to owe $90B+ for compute in 2027 against $105B forecast revenue, and AI bond spreads run about double non-AI peers. The productivity debate is largely unchanged; a Fed Board paper (IFDP 1453) adds a decision-quality channel on non-causal, exposure-based evidence.
 
 This cycle (2026-12-14) the open productivity test came back strong: BLS revised Q3 nonfarm productivity to +4.9% annualized (prelim 3.6%; y/y +2.4%; hours flat; unit labor costs -2.0%; labor share 52.7%, a series low). The revision is output-driven, mirrors the GDP revision to 4.3%, and coexists with ~63K/month payroll growth, so it reads as capital-intensive output without hiring rather than proven broad AI productivity. The Fed hiked to 4.00-4.25% on 12-09 (12-0) with two or more 2027 hikes in the dots; Warsh praised AI-driven investment and productivity but acknowledged tighter financing for data-center builders. The OECD's 12-11 survey (62 countries) found use widespread but shallow (~6% daily at work; +0.2-0.6pp/yr MFP illustrative). Challenger's November AI-cited cuts rebounded to ~21K (28%), mostly outside tech. CORRECTION: Anthropic's IPO priced 11-18 at $83 (~$81B raised) and trades as ANT; earlier reports wrongly called it unpriced.
 
@@ -119,6 +121,8 @@ Atlanta Fed proposes a tax on automation-derived profits paired with subsidies f
 
 ## The Great Debate
 
+*2026-12-28: magnitude still uncertain; displacement still slow/narrow; distribution no new evidence; financing risk rising.*
+
 ### Debate: Magnitude of productivity impact
 - **Optimist:** AI adds 1–2% annual GDP growth within 5 years (Goldman's general framing, a16z, Brynjolfsson's FT commentary); Goldman's own "physical economy" thesis ($7.6T 2026-31) is bullish on capex scale even as its economists turn cautious on timing
 - **Skeptic:** Acemoglu: ~0.07pp/year TFP, 0.7% cumulative over a decade. New this cycle: Goldman's Elsie Peng, using an ICT-revolution J-curve analogy, argues the macro payoff doesn't arrive until 2030-2034 — a Tier 2, methodologically distinct argument converging with Acemoglu's Tier 1 skepticism
@@ -149,26 +153,26 @@ Atlanta Fed proposes a tax on automation-derived profits paired with subsidies f
 
 ## Economic Indicators Tracker
 
-*Tracker note (2026-12-21): columns shifted; now 11-23/30 / 12-07 / 12-14 / 12-21. Unchanged = no fresher data located, not confirmed static.*
+*Tracker note (2026-12-21): columns shifted again 2026-12-28; now 12-07 / 12-14 / 12-21 / 12-28. Unchanged = no fresher data located, not confirmed static.*
 
-| Indicator | 2026-11-23/30 | 2026-12-07 | 2026-12-14 | 2026-12-21 | Direction | Source |
-|-----------|-----------|-----------|-----------|-----------|-----------|--------|
-| Global AI VC funding (Q) | unchanged | unchanged | unchanged | unchanged (Q4 due Jan) | ⇑ | Crunchbase / PitchBook |
-| Hyperscaler AI capex | Nvidia Q3 FY27 rev $115.8B, Q4 guide $130B | 2026 big-five est. ~$700-800B (secondary) | UCLA Anderson: capex near peak, more debt-funded; Nscale WV pause (unverified) | **2026 est. $735-900B+ (Goldman ~$890B, BofA ~$860B); 2027 $1.2-1.6T fcst; BofA FCF -$64B 2026/-$144B 2027 (aggregators); Goldman: $50B capex ~ 1pt S&P EPS** | ⇑ | Company filings / secondary |
-| Enterprise AI adoption % | unchanged | unchanged | OECD survey: 60-75% adults ever-used, ~6% daily at work, ~20% of workers core tasks; BTOS 19.8% still firm-level anchor | **Census-based 25% of firms (17% yr ago, via Anthropic); ECB: 56% of EA users report more output** | ↕ | OECD / Census BTOS |
+| Indicator | 2026-12-07 | 2026-12-14 | 2026-12-21 | 2026-12-28 | Direction | Source |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | -------- |
+| Global AI VC funding (Q) | unchanged | unchanged | unchanged (Q4 due Jan) | unchanged | ⇑ | Crunchbase / PitchBook |
+| Hyperscaler AI capex | 2026 big-five est. ~$700-800B (secondary) | UCLA Anderson: capex near peak, more debt-funded; Nscale WV pause (unverified) | **2026 est. $735-900B+ (Goldman ~$890B, BofA ~$860B); 2027 $1.2-1.6T fcst; BofA FCF -$64B 2026/-$144B 2027 (aggregators); Goldman: $50B capex ~ 1pt S&P EPS** | S&P cuts Nvidia to AA-; SB Energy IPO paused; AI IG spread 166bp vs 85bp (BofA via TIKR) | ⇑ | Company filings / secondary |
+| Enterprise AI adoption % | unchanged | OECD survey: 60-75% adults ever-used, ~6% daily at work, ~20% of workers core tasks; BTOS 19.8% still firm-level anchor | **Census-based 25% of firms (17% yr ago, via Anthropic); ECB: 56% of EA users report more output** | unchanged | ↕ | OECD / Census BTOS |
 | AI job postings / exposure | unchanged | unchanged | unchanged | unchanged | ⇑ | Indeed / BLS |
-| AI-cited layoffs | unchanged | Goldman ~208K cumulative (May23-Oct26) | **Challenger Nov: AI 20,992 (28%); YTD 142,393 (~21%)** | **Goldman net AI drag ~5K jobs/mo (rebuilt method; was ~16K Apr)** | ↑ | Challenger / Goldman |
-| BLS productivity (nonfarm) | unchanged | revision due 12-08 | **Q3 revised +4.9% ann. (prelim 3.6%), y/y +2.4%, ULC -2.0%, labor share 52.7% (series low)** | **Anthropic Index: exposed industries +6pp accel, AI 0.3-1pp/yr (vendor, non-causal)** | ⇑ | BLS |
-| Nonfarm payrolls | unchanged | Nov -6K, UR 4.0% | unchanged (Q3 avg ~63K/mo) | unchanged (Dec jobs 1/9); Furman: UR 4.5 to 4.0% y/y | ↓ | BLS |
-| CPI / PCE | unchanged | unchanged | Oct PCE 3.8% y/y, core 3.3% (via FOMC coverage) | unchanged | ↑ | BLS / BEA |
-| Anthropic / frontier-lab pricing | unchanged | (wrongly) "no price range" | **IPO priced 11-18 at $83, ~$81.3B raised; ANT ~$121.64 on 12-11 (~$1.6T mkt cap per aggregators)** | **Fortune: raised >$100B (conflicts w/ ~$81.3B); OpenAI IPO delayed, round $30B to $20B** | ⇑ | Anthropic / aggregators |
-| Anthropic financials | unchanged | unchanged | Run-rate ~$81B (10-31); 9M26 rev $33.2B | **Run-rate ~$81B (10-31) vs OpenAI ~$50B (11-30, ~20% under target)** | ↗ | S-1 via secondaries |
-| AI infra equity valuations | Nvidia print (+103% y/y) | not checked | not checked | **CoreWeave -20% wk, CDS ~1,240bp, leaves Nasdaq-100 12-21; Oracle CDS ~385bp (secondaries)** | ↓ | Press |
-| US GDP / AI contribution | unchanged | Zandi: AI ~1pt of ~2.5% | Q3 GDP revised 3.4%->4.3% (UCLA/BLS); Fed 2026 median 2.9% | unchanged | ⇑ | BEA / FOMC |
-| Fed policy rate | unchanged | unchanged | **Hiked to 4.00-4.25% on 12-09 (12-0); 2+ hikes in 2027 dots** | unchanged (4.00-4.25%) | ↑ | FOMC |
-| Central-bank AI systemic-risk chorus | No new entrant | No new entrant | Warsh acknowledges tighter data-center financing; no new institution | No new institution; ECB Bulletin 150 is survey work | ↕ | Fed / BoE / ECB / BIS / IMF |
-| Firm-level productivity (academic) | unchanged | unchanged | OECD survey-based +0.2-0.6pp/yr MFP (illustrative); no new NBER paper | **NBER w36166 (model); ECB perceptions survey; Furman: reallocation lowest since 1973** | ↗ | OECD / NBER |
-| Nvidia governance | unchanged | unchanged | unchanged | unchanged | ↗ | SEC 8-K |
+| AI-cited layoffs | Goldman ~208K cumulative (May23-Oct26) | **Challenger Nov: AI 20,992 (28%); YTD 142,393 (~21%)** | **Goldman net AI drag ~5K jobs/mo (rebuilt method; was ~16K Apr)** | unchanged | ↑ | Challenger / Goldman |
+| BLS productivity (nonfarm) | revision due 12-08 | **Q3 revised +4.9% ann. (prelim 3.6%), y/y +2.4%, ULC -2.0%, labor share 52.7% (series low)** | **Anthropic Index: exposed industries +6pp accel, AI 0.3-1pp/yr (vendor, non-causal)** | unchanged | ⇑ | BLS |
+| Nonfarm payrolls | Nov -6K, UR 4.0% | unchanged (Q3 avg ~63K/mo) | unchanged (Dec jobs 1/9); Furman: UR 4.5 to 4.0% y/y | unchanged | ↓ | BLS |
+| CPI / PCE | unchanged | Oct PCE 3.8% y/y, core 3.3% (via FOMC coverage) | unchanged | unchanged | ↑ | BLS / BEA |
+| Anthropic / frontier-lab pricing | (wrongly) "no price range" | **IPO priced 11-18 at $83, ~$81.3B raised; ANT ~$121.64 on 12-11 (~$1.6T mkt cap per aggregators)** | **Fortune: raised >$100B (conflicts w/ ~$81.3B); OpenAI IPO delayed, round $30B to $20B** | unchanged | ⇑ | Anthropic / aggregators |
+| Anthropic financials | unchanged | Run-rate ~$81B (10-31); 9M26 rev $33.2B | **Run-rate ~$81B (10-31) vs OpenAI ~$50B (11-30, ~20% under target)** | BB+ (Kroll, June); ~$17B chip financing in talks | ↗ | S-1 via secondaries |
+| AI infra equity valuations | not checked | not checked | **CoreWeave -20% wk, CDS ~1,240bp, leaves Nasdaq-100 12-21; Oracle CDS ~385bp (secondaries)** | Nvidia $134.93 close 12-22 (-4.6%, secondary) | ↓ | Press |
+| US GDP / AI contribution | Zandi: AI ~1pt of ~2.5% | Q3 GDP revised 3.4%->4.3% (UCLA/BLS); Fed 2026 median 2.9% | unchanged | Q3 third estimate 4.3% (unchanged; GDI 4.6%) | ⇑ | BEA / FOMC |
+| Fed policy rate | unchanged | **Hiked to 4.00-4.25% on 12-09 (12-0); 2+ hikes in 2027 dots** | unchanged (4.00-4.25%) | unchanged | ↑ | FOMC |
+| Central-bank AI systemic-risk chorus | No new entrant | Warsh acknowledges tighter data-center financing; no new institution | No new institution; ECB Bulletin 150 is survey work | unchanged | ↕ | Fed / BoE / ECB / BIS / IMF |
+| Firm-level productivity (academic) | unchanged | OECD survey-based +0.2-0.6pp/yr MFP (illustrative); no new NBER paper | **NBER w36166 (model); ECB perceptions survey; Furman: reallocation lowest since 1973** | Fed IFDP 1453: +2.1pt/yr sales per employee per SD exposure (non-causal) | ↗ | OECD / NBER |
+| Nvidia governance | unchanged | unchanged | unchanged | S&P: controls material weakness, export probes; AA- negative | ↗ | SEC 8-K |
 
 Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
@@ -176,6 +180,7 @@ Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
 ## Predictions & Bets
 
+- **[2026-12-28]** (Tier 3, The Information estimate, 2027 horizon, open) — OpenAI compute owed $90B+ (2027), $120-160B (2028) vs $105B 2027 revenue forecast. Test: funding close and IPO timing.
 - **[2026-11-16]** (Tier 2/3, scenario analysis, 2032 horizon) — Columbia's Van Nieuwerburgh (Brookings): ~$10.3T US AI infrastructure investment 2025–2032 needs ~$3.7T/yr AI revenue (~80% CAGR) to earn a 10% unlevered return. A scenario, not a prediction. Relevant to the Anthropic IPO test (valuation talk $1.5–2T).
 - **[2026-11-17]** (test pending) — Nvidia Q3 FY27 under interim CEO: guide $108B ±2%. Test: print vs. guide, Q4 guide, and any CEO-search news.
 - **[2026-11-09]** (low confidence, near-term, Tier 3 press) — Anthropic IPO: reports of a mid-November roadshow and ~$100B raise at $1.2-2T (conflicting), vs. $965B last round; Reuters says investors doubt the timing. Test: whether pricing occurs before Thanksgiving and at what valuation vs. S-1 commitments (~$895B).
@@ -194,6 +199,7 @@ Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
 ## What This Means for Platform Leaders
 
+- (2026-12-28) Check counterparty exposure and exit terms for compute suppliers that depend on OpenAI revenue or vendor guarantees before committing 2027 capacity.
 - Sentiment and capex fundamentals are moving independently right now — investor bubble-fear cooled a third in a month while hyperscaler capex guidance kept rising. Don't calibrate your own AI-infrastructure planning off market sentiment in either direction; the structural credit/collateral risks (GPU depreciation vs. loan terms) that concerned regulators in August are unchanged by an improved August survey.
 - The capex-to-value gap is now visible in official data (BLS TFP deceleration) and survey data (McKinsey's 39% EBIT-impact figure) simultaneously — don't assume vendor ROI claims will hold up to scrutiny; ask what "scaled" actually means operationally, not just what's in production.
 - Central banks are treating AI concentration as a financial-stability risk independent of whether the productivity case pans out. If your platform strategy depends on continued hyperscaler capex growth, model a scenario where that capex decelerates for balance-sheet reasons unrelated to AI's actual usefulness.
@@ -202,6 +208,7 @@ Directions: ↑ rising, → flat, ↓ declining, ⇑ surging, ↗ emerging
 
 ## Changelog
 
+- **[2026-12-28]** — Tracker shifted. Added Nvidia AA- downgrade, SB Energy IPO pause, OpenAI compute bill, AI bond spreads, Fed IFDP 1453, SI Force memo (existing law applies), SI Workforce Hub. Debates: magnitude and displacement unchanged; systemic risk now reaching ratings and primary markets.
 - **[2026-12-21]** — Tracker columns shifted. New: Anthropic Economic Index Undercurrents (12-15; vendor DiD, 0.3-1pp/yr AI contribution, no visible unemployment/pay effect); Goldman net AI drag ~5K/mo (method rebuilt; clerical adoption ~25%); Furman/PIIE narrow shock (reallocation lowest since 1973); ECB Research Bulletin 150 (perceptions); Stanford DEL Dec update (22-25 exposed -4.2% y/y); NBER w36166 (model); OpenAI revenue/funding squeeze (WSJ/FT via Fortune); neocloud credit stress (Nscale, CoreWeave; secondaries); Goldman $50B capex ~ 1pt S&P EPS. Debate: magnitude stays uncertain/modestly less skeptic; displacement still slow/narrow; systemic-risk thread moves from warnings to counterparty-specific credit stress. DISCREPANCY: Fortune says Anthropic IPO raised >$100B vs ~$81.3B earlier. Contrarian Take on the Anthropic Index.
 
 - **[2026-12-14]** — Tracker columns shifted. New: BLS Q3 productivity revised to +4.9% (verified bls.gov; labor share 52.7% series low, hours flat, manufacturing -0.5%); FOMC 12-09 hike to 4.00-4.25% (12-0, via secondaries); Challenger Nov (AI 20,992, 28%; YTD 142,393); OECD Global Survey on AI (12-11; +0.2-0.6pp/yr MFP illustrative, ~6% daily work use); UCLA Anderson Dec forecast. CORRECTION: prior reports (11-23 through 12-07) said Anthropic IPO was unpriced; it priced 11-18 at $83 and trades as ANT (aggregator-sourced, EDGAR not opened; analyst is Anthropic-built, disclosed). Debate shift: magnitude moves from "genuinely uncertain" to "uncertain, modestly less skeptic" on one strong quarter; displacement unchanged (slow); contrarian take written on the productivity print.
